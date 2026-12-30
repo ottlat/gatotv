@@ -2,42 +2,47 @@
 
 Generador automático de XMLTV desde [GatoTV - Guía completa](https://www.gatotv.com/guia_tv/completa).
 
-## Qué hace
+## Archivos publicados
 
-- Ejecuta cada 6 horas mediante GitHub Actions.
-- Permite ejecución manual desde la pestaña Actions.
-- Genera `public/epg.xml` y `public/epg.xml.gz`.
-- Valida el XML antes de reemplazar los archivos.
-- Publica ambos archivos mediante GitHub Pages.
-- Usa `America/Lima` como zona horaria predeterminada.
+- `epg.xml`: guía XMLTV.
+- `epg.xml.gz`: guía comprimida.
+- `channels.json`: catálogo de canales con identificador, nombre, URL de la ficha y campos `images.logo` e `images.icon`.
 
-## Activación
+## Horarios
 
-1. Crea un repositorio público llamado `epg-gatotv`.
-2. Sube todos los archivos de este proyecto respetando las carpetas.
-3. En GitHub abre **Settings → Actions → General** y habilita permisos de escritura para Actions:
-   **Workflow permissions → Read and write permissions**.
-4. Abre **Settings → Pages**. En **Build and deployment**, selecciona **GitHub Actions**.
-5. Abre **Actions → Actualizar EPG GatoTV → Run workflow**.
-6. Revisa los registros. Si termina correctamente, Pages publicará los archivos.
+Todos los horarios de `epg.xml` se publican en UTC con el desplazamiento `+0000), siguiendo el modelo de los proyectos Movistar.
+
+- Las fichas que identifican un país se interpretan usando la zona horaria IANA de ese país.
+- Los canales sin país explícito se interpretan en `America/Lima`, para no inventar un desplazamiento en señales panregionales o ambiguas.
+- Después de interpretar el horario local de origen, el extractor convierte el instante a UTC.
+- La validación impide publicar el XML si algún inicio o final no termina en `+0000`.
+
+IPTV Pro y otros reproductores compatibles adaptan la hora UTC a la zona horaria del dispositivo. No se aplica un cambio fijo de horas a toda la guía.
+
+## Imágenes de canales
+
+El extractor intenta obtener los logotipos e iconos desde los atributos de imagen disponibles en los enlaces de canales de GatoTV. El catálogo `channels.json` expone ambos campos dentro de `images`. Cuando hay una imagen válida, el XMLTV incluye `<icon src="..."/>` dentro de `<channel>`.
+
+Si GatoTV no proporciona una imagen para un canal, el catálogo conserva el campo como `null` y el XML no inventa una URL.
+
+## Automatización y validación
+
+- GitHub Actions ejecuta la extracción cada 6 horas y permite ejecución manual.
+- Se consultan tres días de programación.
+- Se conservan hasta 12 tareas concurrentes.
+- Se validan cantidades mínimas de canales y programas por día.
+- Se valida el XML antes de reemplazar los archivos.
+- Los archivos se escriben de forma atómica para evitar publicaciones parciales.
+- GitHub Pages publica los archivos de la carpeta `public`.
 
 ## URLs
 
-Sustituye `TU_USUARIO` por tu usuario de GitHub:
+- XML: https://ottlat.github.io/gatotv/epg.xml
+- GZIP: https://ottlat.github.io/gatotv/epg.xml.gz
+- Catálogo: https://ottlat.github.io/gatotv/channels.json
 
-- XML: `https://TU_USUARIO.github.io/epg-gatotv/epg.xml`
-- GZIP: `https://TU_USUARIO.github.io/epg-gatotv/epg.xml.gz`
+## Compatibilidad del HTML de GatoTV
 
-## Importante: compatibilidad del HTML de GatoTV
+El scraper depende de la estructura de la guía y de las fichas de canal de GatoTV. Si la web cambia y la extracción deja de cumplir los controles mínimos, la ejecución falla deliberadamente en vez de publicar una guía vacía o incompleta.
 
-GatoTV puede modificar su estructura HTML. El scraper usa los selectores históricos `tbl_EPG_row`, `tbl_EPG_TimesColumn`, `div_program_title_on_channel` y `div_episode_programa_on_channel`. Si la web cambia esos selectores, la ejecución fallará deliberadamente en vez de publicar una guía vacía o incompleta.
-
-Antes de usar la URL en producción, comprueba el resultado en **Actions → logs** y abre los XML publicados. Este proyecto es un punto de partida que requiere validar la extracción real contra la versión actual de GatoTV.
-
-## Frecuencia
-
-GitHub Actions programa la tarea cada 6 horas. GitHub puede retrasar las ejecuciones programadas cuando hay alta demanda; no es una garantía de ejecución exacta al minuto.
-
-## Zona horaria
-
-La salida está configurada para `America/Lima`. Verifica que las horas mostradas por GatoTV correspondan a esa zona. Si GatoTV sirve horarios en otra zona, ajusta `EPG_TIMEZONE` y la conversión antes de publicar.
+La programación de GitHub Actions puede retrasarse cuando hay alta demanda; cada seis horas es la frecuencia solicitada, no una garantía de ejecución exacta al minuto.
