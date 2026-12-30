@@ -320,7 +320,7 @@ def scrape() -> None:
         attrib={
             "source-info-name": "GatoTV",
             "generator-info-name": "epg-gatotv",
-            "generator-info-url": "https://github.com/ottlat/epg-gatotv",
+            "generator-info-url": "https://github.com/ottlat/gatotv",
         },
     )
     used_ids = set()
