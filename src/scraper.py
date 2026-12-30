@@ -375,12 +375,13 @@ def scrape() -> None:
 
     xml_bytes = etree.tostring(root, xml_declaration=True, encoding="UTF-8", pretty_print=True)
     etree.fromstring(xml_bytes)
-    if re.search(rb'(?:start|stop)="[^"]+ (?!\\+0000)', xml_bytes):
+    timestamps = re.findall(rb'(?:start|stop)="([^"]+)"', xml_bytes)
+    if not timestamps or any(not value.endswith(b" +0000") for value in timestamps):
         raise RuntimeError("Se detectaron horarios que no están expresados en UTC (+0000).")
     OUT.mkdir(parents=True, exist_ok=True)
     atomic_write(OUT / "epg.xml", xml_bytes)
     catalog = {"source": "GatoTV", "generated_at": datetime.now(timezone.utc).isoformat(), "timezone": "UTC", "channels": catalog_channels}
-    catalog_bytes = (json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n").encode("utf-8")
+    catalog_bytes = json.dumps(catalog, ensure_ascii=False, indent=2).encode("utf-8") + bytes([10])
     atomic_write(OUT / "channels.json", catalog_bytes)
 
     import io
