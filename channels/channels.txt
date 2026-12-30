@@ -1,0 +1,470 @@
+canal.1.colombia | Canal 1 (Colombia)
+canal.azteca.uno | Canal Azteca Uno
+canal.azteca.uno.2.horas | Canal Azteca Uno -2 Horas
+canal.la.1 | Canal La 1
+canal.2.de.el.salvador | Canal 2 de El Salvador
+canal.2.de.m.xico.canal.las.estrellas.xew | Canal 2 de México (Canal Las Estrellas - XEW)
+canal.2.de.nicaragua.televicentro | Canal 2 de Nicaragua (Televicentro)
+canal.2.de.panam.tvn.2 | Canal 2 de Panamá (TVN-2)
+canal.2.de.rep.blica.dominicana.teleantillas | Canal 2 de República Dominicana (Teleantillas)
+canal.la.2 | Canal La 2
+canal.3.de.guatemala | Canal 3 de Guatemala
+canal.antena.3.de.espa.a | Canal Antena 3 de España
+canal.4.de.costa.rica | Canal 4 de Costa Rica
+canal.4.de.el.salvador | Canal 4 de El Salvador
+canal.4.de.guadalajara.m.xico | Canal 4 de Guadalajara (México)
+canal.cuatro.de.espa.a | Canal Cuatro de España
+canal.rts | Canal RTS
+canal.5.de.m.xico.xhgc | Canal 5 de México (XHGC)
+canal.5.de.rep.blica.dominicana.telemicro | Canal 5 de República Dominicana (Telemicro)
+canal.5.el.l.der.honduras | Canal 5 El Líder (Honduras)
+canal.telecinco | Canal Telecinco
+canal.6.de.costa.rica | Canal 6 de Costa Rica
+canal.6.de.el.salvador | Canal 6 de El Salvador
+canal.6.de.puerto.rico.wipr.tv | Canal 6 de Puerto Rico (WIPR-TV)
+canal.la.sexta | Canal La Sexta
+canal.7.de.antena.latina.rep.blica.dominicana | Canal 7 de Antena Latina (República Dominicana)
+canal.7.de.costa.rica.teletica | Canal 7 de Costa Rica (Teletica)
+canal.7.de.guatemala | Canal 7 de Guatemala
+canal.7.de.puerto.rico.teleisla | Canal 7 de Puerto Rico (teleisla)
+canal.azteca.7.m.xico | Canal Azteca 7 (México)
+canal.9.de.color.visi.n.rep.blica.dominicana | Canal 9 de Color Visión (República Dominicana)
+canal.9.de.honduras.vica | Canal 9 de Honduras (Vica)
+canal.9.de.m.xico.xeq.tdt | Canal 9 de México (XEQ-TDT)
+canal.9.de.panam.tvmax | Canal 9 de Panamá (TVMax)
+canal.9.noticias.paraguay | Canal 9 Noticias (Paraguay)
+canal.tc.televisi.n | Canal TC Televisión
+canal.11.de.costa.rica | Canal 11 de Costa Rica
+canal.11.de.guatemala | Canal 11 de Guatemala
+canal.11.de.m.xico | Canal 11 de México
+canal.telesistema.11.rep.blica.dominicana | Canal Telesistema 11 (República Dominicana)
+canal.12.de.el.salvador | Canal 12 de El Salvador
+canal.13.de.argentina.el.trece | Canal 13 de Argentina (El Trece)
+canal.13.de.chile | Canal 13 de Chile
+canal.13.de.colombia.trece | Canal 13 de Colombia (Trece)
+canal.13.de.costa.rica | Canal 13 de Costa Rica
+canal.13.de.guatemala | Canal 13 de Guatemala
+canal.13.de.nicaragua.viva.nicaragua | Canal 13 de Nicaragua (Viva Nicaragua)
+canal.13.de.puerto.rico.teleoro | Canal 13 de Puerto Rico (Teleoro)
+canal.telecentro.13.de.rep.blica.dominicana | Canal Telecentro (13 de República Dominicana)
+canal.14.de.m.xico | Canal 14 de México
+canal.15.digital.quince.telemicro.rep.blica.dominicana | Canal 15 (Digital Quince Telemicro) (República Dominicana)
+canal.teleislas | Canal Teleislas
+canal.21.de.el.salvador.megavisi.n | Canal 21 de El Salvador (Megavisión)
+canal.22.de.m.xico | Canal 22 de México
+canal.tn23 | Canal TN23
+canal.guatevisi.n | Canal Guatevisión
+canal.27.de.guatemala | Canal 27 de Guatemala
+canal.29.de.teleuniverso.rep.blica.dominicana | Canal 29 de TeleUniverso (República Dominicana)
+canal.azteca.guatemala | Canal Azteca Guatemala
+canal.37.de.rep.blica.dominicana.cdn | Canal 37 de República Dominicana (CDN)
+canal.extra.tv.42.de.costa.rica | Canal Extra TV 42 de Costa Rica
+canal.vamos | Canal #Vamos
+canal.hola.tv | Canal ¡HOLA! TV
+canal.13.de.paraguay.trece | Canal 13 de Paraguay (Trece)
+canal.24.horas.chile | Canal 24 Horas (Chile)
+canal.24.horas.tve | Canal 24 Horas (TVE)
+canal.4.de.monterrey.xefb.tdt | Canal 4 de Monterrey (XEFB-TDT)
+canal.a.e.chile | Canal A&E (Chile)
+canal.a.e.m.xico | Canal A&E (México)
+canal.a.e.panregional | Canal A&E (Panregional)
+canal.a | Canal a+
+canal.a.guate | Canal A+ Guate
+canal.a3cine | Canal A3CINE
+canal.adn.noticias | Canal ADN Noticias
+canal.adrenalina.sports.network | Canal Adrenalina Sports Network
+canal.adult.swim.m.xico | Canal Adult Swim (México)
+canal.adult.swim.panregional | Canal Adult Swim (Panregional)
+canal.agrotendencia.tv | Canal Agrotendencia TV
+canal.amc.colombia | Canal AMC (Colombia)
+canal.amc.espa.a | Canal AMC (España)
+canal.amc.m.xico | Canal AMC (México)
+canal.amc.break | Canal AMC Break
+canal.amc.crime | Canal AMC Crime
+canal.amc.living.espa.a | Canal AMC Living (España)
+canal.am.rica.televisi.n.per | Canal América Televisión (Perú)
+canal.am.rica.tev | Canal América TeVé
+canal.america.tv.argentina | Canal America TV (Argentina)
+canal.animal.planet.m.xico | Canal Animal Planet (México)
+canal.animal.planet.panregional | Canal Animal Planet (Panregional)
+canal.animal.planet.sur | Canal Animal Planet (Sur)
+canal.antena.3 | Canal Antena 3
+canal.antigua.guatemala | Canal Antigua (Guatemala)
+canal.atreseries.espa.a | Canal Atreseries (España)
+canal.atreseries.internacional | Canal Atreseries (Internacional)
+canal.atv | Canal ATV
+canal.axn.andes | Canal AXN (Andes)
+canal.axn.espa.a | Canal AXN (España)
+canal.axn.m.xico | Canal AXN (México)
+canal.axn.sur | Canal AXN (Sur)
+canal.axn.venezuela | Canal AXN (Venezuela)
+canal.axn.movies.espa.a | Canal AXN Movies (España)
+canal.aym.sports | Canal AYM Sports
+canal.baby.tv.latinoam.rica | Canal Baby TV (Latinoamérica)
+canal.babyfirst.tv | Canal BabyFirst TV
+canal.bandamax | Canal Bandamax
+canal.bar.a.tv | Canal Barça TV
+canal.bbc.news.international | Canal BBC News (International)
+canal.be.mad | Canal Be Mad
+canal.bein.sport.en.espa.ol | Canal beIN Sport en Español
+canal.bet.jams | Canal BET Jams
+canal.bitme | Canal BitMe
+canal.bloomberg | Canal Bloomberg
+canal.cablenoticias | Canal Cablenoticias
+canal.calle.13 | Canal Calle 13
+canal.capital.colombia | Canal Capital (Colombia)
+canal.caracol.colombia | Canal Caracol (Colombia)
+canal.caracol.internacional | Canal Caracol Internacional
+canal.cartoon.network.atl.ntico.norte | Canal Cartoon Network (Atlántico Norte)
+canal.cartoon.network.atl.ntico.sur | Canal Cartoon Network (Atlántico Sur)
+canal.cartoon.network.m.xico | Canal Cartoon Network (México)
+canal.cartoon.network.pac.fico | Canal Cartoon Network (Pacífico)
+canal.cartoonito.m.xico | Canal Cartoonito (México)
+canal.cartoonito.panregional | Canal Cartoonito (Panregional)
+canal.cartoonito.sur | Canal Cartoonito (Sur)
+canal.castilla.la.mancha.media | Canal Castilla-La Mancha Media
+canal.cdn.deportes | Canal CDN Deportes
+canal.chilevisi.n.chv | Canal Chilevisión (CHV)
+canal.cine.estelar | Canal Cine Estelar
+canal.cine.mexicano | Canal Cine Mexicano
+canal.cine.nostalgia | Canal Cine Nostalgia
+canal.cine.sony | Canal Cine Sony
+canal.cinecanal.m.xico | Canal Cinecanal (México)
+canal.cinecanal.pac.fico | Canal Cinecanal (Pacífico)
+canal.cinecanal.sur | Canal Cinecanal (Sur)
+canal.cineclick | Canal CineClick
+canal.cinelatino | Canal Cinelatino
+canal.cinelatino.u.s.a | Canal Cinelatino U.S.A.
+canal.cinema | Canal Cinema
+canal.cinema.2 | Canal Cinema +
+canal.cinema.platino | Canal Cinema Platino
+canal.cinemax.chile | Canal Cinemax (Chile)
+canal.cinemax.m.xico | Canal Cinemax (México)
+canal.cinemax.panregional | Canal Cinemax (Panregional)
+canal.city.tv | Canal City TV
+canal.clan.tve | Canal Clan TVE
+canal.claro.tv | Canal Claro TV
+canal.clic | Canal Clic
+canal.cnn.chile | Canal CNN Chile
+canal.cnn.en.espa.ol | Canal CNN en Español
+canal.cnn.internacional | Canal CNN Internacional
+canal.cocina | Canal Cocina
+canal.comedy.central.centro | Canal Comedy Central (Centro)
+canal.comedy.central.espa.a | Canal Comedy Central (España)
+canal.comedy.central.m.xico | Canal Comedy Central (México)
+canal.concert.channel | Canal Concert Channel
+canal.congreso.colombia | Canal Congreso (Colombia)
+canal.cosmopolitan.espa.a | Canal Cosmopolitan (España)
+canal.de.las.estrellas.1.hora.m.xico.xew | Canal de las Estrellas -1 Hora - México (XEW)
+canal.de.las.estrellas.2.horas.m.xico.xew | Canal de las Estrellas -2 Horas - México (XEW)
+canal.de.pel.cula | Canal De Película
+canal.de.pel.cula.cl.sico | Canal De Película Clásico
+canal.deutsche.welle | Canal Deutsche Welle
+canal.dhe | Canal DHE
+canal.discovery.channel.chile | Canal Discovery Channel (Chile)
+canal.discovery.channel.espa.a | Canal Discovery Channel (España)
+canal.discovery.channel.m.xico | Canal Discovery Channel (México)
+canal.discovery.en.espa.ol | Canal Discovery en Español
+canal.discovery.familia | Canal Discovery Familia
+canal.discovery.home.health.colombia | Canal Discovery Home & Health (Colombia)
+canal.discovery.home.health.m.xico | Canal Discovery Home & Health (México)
+canal.discovery.kids.chile | Canal Discovery Kids (Chile)
+canal.discovery.kids.latinoam.rica | Canal Discovery Kids (Latinoamérica)
+canal.discovery.kids.m.xico | Canal Discovery Kids (México)
+canal.discovery.science.latinoam.rica | Canal Discovery Science (Latinoamérica)
+canal.discovery.theater.latinoam.rica | Canal Discovery Theater (Latinoamérica)
+canal.discovery.turbo.latinoam.rica | Canal Discovery Turbo (Latinoamérica)
+canal.discovery.world.latinoam.rica | Canal Discovery World Latinoamérica
+canal.disney.channel.centro | Canal Disney Channel (Centro)
+canal.disney.channel.m.xico | Canal Disney Channel (México)
+canal.disney.channel.sur | Canal Disney Channel (Sur)
+canal.disney.junior.espa.a | Canal Disney Junior (España)
+canal.disney.junior.norte | Canal Disney Junior (Norte)
+canal.disney.junior.sur | Canal Disney Junior (Sur)
+canal.distrito.comedia | Canal Distrito Comedia
+canal.divinity | Canal Divinity
+canal.dreamworks.channel.latinoam.rica | Canal DreamWorks Channel (Latinoamérica)
+canal.dw.latinoam.rica | Canal DW (Latinoamérica)
+canal.e.entertainment.television.chile | Canal E! Entertainment Television (Chile)
+canal.e.entertainment.television.panregional | Canal E! Entertainment Television (Panregional)
+canal.ecuador.tv | Canal Ecuador TV
+canal.ecuavisa.ecuador | Canal Ecuavisa (Ecuador)
+canal.ecuavisa.internacional | Canal Ecuavisa Internacional
+canal.efekto.tv.efekto.noticias | Canal Efekto TV (Efekto Noticias)
+canal.el.financiero.tv | Canal El Financiero TV
+canal.elgourmet | Canal Elgourmet
+canal.energy | Canal Energy
+canal.enlace.tbn | Canal Enlace (TBN)
+canal.esne.tv | Canal ESNE TV
+canal.espn.chile | Canal ESPN (Chile)
+canal.espn.colombia | Canal ESPN (Colombia)
+canal.espn.m.xico | Canal ESPN (México)
+canal.espn.norte | Canal ESPN (Norte)
+canal.espn.sur | Canal ESPN (Sur)
+canal.espn.2.colombia | Canal ESPN 2 (Colombia)
+canal.espn.2.norte | Canal ESPN 2 (Norte)
+canal.espn.2.sur | Canal ESPN 2 (Sur)
+canal.espn.2.venezuela | Canal ESPN 2 (Venezuela)
+canal.espn.2.m.xico | Canal ESPN 2 México
+canal.espn.3.norte | Canal ESPN 3 (Norte)
+canal.espn.3.sur | Canal ESPN 3 (Sur)
+canal.espn.4.centroam.rica.y.caribe | Canal ESPN 4 (Centroamérica y Caribe)
+canal.espn.4.m.xico | Canal ESPN 4 (México)
+canal.espn.4.norte | Canal ESPN 4 (Norte)
+canal.espn.4.sur | Canal ESPN 4 (Sur)
+canal.espn.5.centroam.rica.y.rep.blica.dominicana | Canal ESPN 5 (Centroamérica y República Dominicana)
+canal.espn.5.m.xico | Canal ESPN 5 (México)
+canal.espn.5.sudam.rica | Canal ESPN 5 (Sudamérica)
+canal.espn.6.centroam.rica.y.rep.blica.dominicana | Canal ESPN 6 (Centroamérica y República Dominicana)
+canal.espn.6.m.xico | Canal ESPN 6 (México)
+canal.espn.6.sudam.rica | Canal ESPN 6 (Sudamérica)
+canal.espn.7.sudam.rica | Canal ESPN 7 (Sudamérica)
+canal.espn.deportes | Canal ESPN Deportes
+canal.espn.premium.chile | Canal ESPN Premium (Chile)
+canal.estrella.tv | Canal Estrella TV
+canal.etb.1 | Canal ETB 1
+canal.etb.2 | Canal ETB 2
+canal.eurochannel | Canal Eurochannel
+canal.euronews | Canal Euronews
+canal.europa.europa | Canal Europa Europa
+canal.eurosport.1.espa.a | Canal Eurosport 1 (España)
+canal.eurosport.2.espa.a | Canal Eurosport 2 (España)
+canal.ewtn.en.espa.ol | Canal EWTN en Español
+canal.exa.tv | Canal Exa TV
+canal.excelsior.tv | Canal Excelsior TV
+canal.film.arts | Canal Film & Arts
+canal.foro.tv | Canal Foro TV
+canal.fox.costa.rica | Canal Fox (Costa Rica)
+canal.fox.el.salvador | Canal Fox (El Salvador)
+canal.fox.guatemala | Canal Fox (Guatemala)
+canal.fox.honduras | Canal Fox (Honduras)
+canal.fox.m.xico | Canal Fox (México)
+canal.fox.nicaragua | Canal Fox (Nicaragua)
+canal.fox.deportes | Canal Fox Deportes
+canal.fox.news | Canal Fox News
+canal.fox.sports.cono.sur | Canal Fox Sports (Cono Sur)
+canal.fox.costa.rica.2 | Canal FOX+ (Costa Rica)
+canal.fox.guatemala.2 | Canal FOX+ (Guatemala)
+canal.fox.honduras.2 | Canal FOX+ (Honduras)
+canal.frecuencia.latina | Canal Frecuencia Latina
+canal.futv | Canal FUTV
+canal.fx.centro | Canal FX (Centro)
+canal.fx.chile | Canal FX (Chile)
+canal.fx.m.xico | Canal FX (México)
+canal.galicia.tv | Canal Galicia TV
+canal.gamavisi.n | Canal Gamavisión
+canal.gol.play.espa.a | Canal GOL PLAY (España)
+canal.golden.m.xico | Canal Golden (México)
+canal.golden.panregional | Canal Golden (Panregional)
+canal.golden.edge | Canal Golden Edge
+canal.golden.multiplex | Canal Golden Multiplex
+canal.golden.plus | Canal Golden Plus
+canal.golden.premier | Canal Golden Premier
+canal.golden.premier.2 | Canal Golden Premier 2
+canal.golf.channel.latinoam.rica | Canal Golf Channel (Latinoamérica)
+canal.hbo.chile | Canal HBO (Chile)
+canal.hbo.latinoam.rica | Canal HBO (Latinoamérica)
+canal.hbo.2.latinoam.rica | Canal HBO 2 Latinoamérica
+canal.hbo.family.latinoam.rica | Canal HBO Family Latinoamérica
+canal.hbo.latino.este | Canal HBO Latino Este
+canal.hbo.mundi | Canal HBO Mundi
+canal.hbo.plus | Canal HBO Plus
+canal.hbo.pop | Canal HBO Pop
+canal.hbo.signature.latinoam.rica | Canal HBO Signature Latinoamérica
+canal.hbo.xtreme | Canal HBO Xtreme
+canal.historia.espa.a | Canal Historia (España)
+canal.history.chile | Canal History (Chile)
+canal.history.m.xico | Canal History (México)
+canal.history.panregional | Canal History (Panregional)
+canal.history.2.m.xico | Canal History 2 (México)
+canal.history.2.panregional | Canal History 2 (Panregional)
+canal.history.en.espa.ol | Canal History en Español
+canal.hitn | Canal HITN
+canal.hln | Canal HLN
+canal.hollywood.espa.a | Canal Hollywood (España)
+canal.htv | Canal HTV
+canal.iberalia.tv | Canal Iberalia TV
+canal.ingenio.tv.m.xico | Canal Ingenio TV (México)
+canal.institucional.colombia | Canal Institucional (Colombia)
+canal.inti.network | Canal Inti Network
+canal.investigation.discovery.m.xico | Canal Investigation Discovery (México)
+canal.investigation.discovery.panregional | Canal Investigation Discovery (Panregional)
+canal.la.red.chile | Canal La Red (Chile)
+canal.la.red.tv.guatemala | Canal La Red TV (Guatemala)
+canal.la.tele.paraguay | Canal La Tele (Paraguay)
+canal.laotra | Canal laOtra
+canal.las.estrellas.latinoam.rica | Canal Las Estrellas Latinoamérica
+canal.lifetime.m.xico | Canal Lifetime (México)
+canal.lifetime.panregional | Canal Lifetime (Panregional)
+canal.m.acci.n | Canal M+ Acción
+canal.mar.a.visi.n | Canal María Visión
+canal.max.anime.latinoam.rica | Canal Max Anime (Latinoamérica)
+canal.mc | Canal MC
+canal.mega.chile | Canal Mega (Chile)
+canal.mega.espa.a | Canal Mega (España)
+canal.meganoticias.mx | Canal Meganoticias MX
+canal.mexiquense.tv | Canal Mexiquense TV
+canal.milenio.tv | Canal Milenio TV
+canal.movistar.comedia | Canal Movistar Comedia
+canal.movistar.laliga | Canal Movistar LaLiga
+canal.mtv.centro | Canal MTV (Centro)
+canal.mtv.espa.a | Canal MTV (España)
+canal.mtv.m.xico | Canal MTV (México)
+canal.mtv.sur | Canal MTV (Sur)
+canal.multimedios.costa.rica | Canal Multimedios (Costa Rica)
+canal.multimedios.plus | Canal Multimedios Plus
+canal.national.geographic.centro | Canal National Geographic (Centro)
+canal.national.geographic.espa.a | Canal National Geographic (España)
+canal.national.geographic.m.xico | Canal National Geographic (México)
+canal.neox | Canal Neox
+canal.nfl.network | Canal NFL Network
+canal.nhk.world | Canal NHK World
+canal.nick.jr.espa.a | Canal Nick Jr. (España)
+canal.nick.jr.latinoam.rica | Canal Nick Jr. (Latinoamérica)
+canal.nickelodeon.centro | Canal Nickelodeon (Centro)
+canal.nickelodeon.espa.a | Canal Nickelodeon (España)
+canal.nickelodeon.m.xico | Canal Nickelodeon (México)
+canal.nickmusic | Canal NickMusic
+canal.noticias.py.paraguay | Canal Noticias PY (Paraguay)
+canal.nova | Canal Nova
+canal.ntn24.nuestra.tele.noticias.24.horas | Canal NTN24 (Nuestra Tele Noticias 24 Horas)
+canal.odisea | Canal Odisea
+canal.pakapaka | Canal Pakapaka
+canal.panamericana.televisi.n | Canal Panamericana Televisión
+canal.p.nico | Canal Pánico
+canal.paraguay.tv | Canal Paraguay TV
+canal.paravisi.n | Canal Paravisión
+canal.pasiones.estados.unidos | Canal Pasiones (Estados Unidos)
+canal.pasiones.latinoam.rica | Canal Pasiones (Latinoamérica)
+canal.per.m.gico | Canal Perú Mágico
+canal.plural.tv.m.xico | Canal Plural TV (México)
+canal.punto.2.puerto.rico | Canal Punto 2 Puerto Rico
+canal.px.sports | Canal PX Sports
+canal.rai.international | Canal RAI International
+canal.rcn.colombia | Canal RCN (Colombia)
+canal.rcn.novelas | Canal RCN Novelas
+canal.rcn.nuestra.tele.internacional | Canal RCN Nuestra Tele (Internacional)
+canal.real.madrid.tv | Canal Real Madrid TV
+canal.regi.n | Canal Región+
+canal.semillitas | Canal Semillitas
+canal.se.al.colombia | Canal Señal Colombia
+canal.sky.one.m.xico | Canal Sky One (México)
+canal.sky.sports.1.m.xico | Canal Sky Sports 1 (México)
+canal.sky.sports.16 | Canal Sky Sports 16
+canal.sky.sports.24 | Canal Sky Sports 24
+canal.snt.paraguay | Canal SNT (Paraguay)
+canal.sony.chile | Canal Sony (Chile)
+canal.sony.m.xico | Canal Sony (México)
+canal.sony.centro | Canal Sony Centro
+canal.sony.movies.latinoam.rica | Canal Sony Movies Latinoamérica
+canal.sorpresa | Canal Sorpresa
+canal.space.chile | Canal Space (Chile)
+canal.space.m.xico | Canal Space (México)
+canal.space.panregional | Canal Space (Panregional)
+canal.space.sur | Canal Space (Sur)
+canal.star.channel.argentina | Canal Star Channel (Argentina)
+canal.star.channel.centro | Canal Star Channel (Centro)
+canal.star.channel.m.xico | Canal Star Channel (México)
+canal.star.tve | Canal Star TVE
+canal.starz.encore.espa.ol | Canal Starz Encore Español
+canal.studio.universal.m.xico | Canal Studio Universal (México)
+canal.studio.universal.panregional | Canal Studio Universal (Panregional)
+canal.sun.channel | Canal Sun Channel
+canal.sundance.tv.espa.a | Canal Sundance TV (España)
+canal.sur | Canal Sur
+canal.sur.andaluc.a | Canal Sur Andalucía
+canal.sur.tv.itap.a.paraguay | Canal Sur TV Itapúa (Paraguay)
+canal.syfy.espa.a | Canal Syfy (España)
+canal.tcm.espa.a | Canal TCM (España)
+canal.tcm.panregional | Canal TCM (Panregional)
+canal.teleamazonas | Canal Teleamazonas
+canal.teleantioquia | Canal Teleantioquia
+canal.telecaf | Canal Telecafé
+canal.telecaribe | Canal Telecaribe
+canal.telecentro.tv | Canal Telecentro TV
+canal.teledeporte | Canal Teledeporte
+canal.telef.argentina | Canal Telefé (Argentina)
+canal.telefe.internacional | Canal Telefe Internacional
+canal.telef.rmula | Canal Telefórmula
+canal.telefuturo | Canal Telefuturo
+canal.telehit | Canal Telehit
+canal.telehit.m.sica | Canal Telehit Música
+canal.telehit.m.sica.plus | Canal Telehit Música Plus
+canal.telemadrid | Canal TeleMadrid
+canal.telemundo.m.xico | Canal Telemundo (México)
+canal.telemundo.panregional | Canal Telemundo (Panregional)
+canal.telemundo.puerto.rico | Canal Telemundo Puerto Rico
+canal.telenostalgia | Canal Telenostalgia
+canal.telepac.fico | Canal Telepacífico
+canal.telesistema.informativo.tsi.honduras | Canal Telesistema Informativo (TSI) (Honduras)
+canal.teleunion.rep.blica.dominicana | Canal Teleunion (República Dominicana)
+canal.televisi.n.canaria | Canal Televisión Canaria
+canal.televisi.n.dominicana | Canal Televisión Dominicana
+canal.televisi.n.p.blica.argentina | Canal Televisión Pública (Argentina)
+canal.tlc.m.xico | Canal TLC (México)
+canal.tlc.panregional | Canal TLC (Panregional)
+canal.tlnovelas.latinoam.rica | Canal TLNovelas (Latinoamérica)
+canal.tlnovelas.m.xico | Canal TLNovelas (México)
+canal.tnt.centroam.rica.y.caribe | Canal TNT (Centroamérica y Caribe)
+canal.tnt.m.xico | Canal TNT (México)
+canal.tnt.pac.fico | Canal TNT (Pacífico)
+canal.tnt.sur | Canal TNT (Sur)
+canal.tnt.novelas.guatemala | Canal TNT Novelas (Guatemala)
+canal.tnt.novelas.latinoam.rica | Canal TNT Novelas (Latinoamérica)
+canal.tnt.series | Canal TNT Series
+canal.tooncast | Canal Tooncast
+canal.tr3s | Canal Tr3s
+canal.tro | Canal Tro
+canal.tudn.centroam.rica | Canal TUDN (Centroamérica)
+canal.tudn.estados.unidos | Canal TUDN (Estados Unidos)
+canal.tudn.m.xico | Canal TUDN (México)
+canal.tv.agro.centroam.rica | Canal TV Agro Centroamérica
+canal.tv.azteca.coraz.n | Canal TV Azteca Corazón
+canal.tv.azteca.deportes | Canal TV Azteca Deportes
+canal.tv.azteca.mundo | Canal TV Azteca Mundo
+canal.tv.chile | Canal TV Chile
+canal.tv.globo.internacional | Canal TV Globo Internacional
+canal.tv5monde | Canal TV5MONDE
+canal.tvc.deportes | Canal TVC Deportes
+canal.tve.internacional.televisi.n.espa.ola | Canal TVE Internacional (Televisión Española)
+canal.tvn.chile | Canal TVN (Chile)
+canal.tvunam | Canal TVUNAM
+canal.tyc.sports | Canal TyC Sports
+canal.ultra.cine | Canal Ultra Cine
+canal.ultra.docu | Canal Ultra Docu
+canal.ultra.fiesta | Canal Ultra Fiesta
+canal.ultra.film | Canal Ultra Film
+canal.ultra.kidz | Canal Ultra Kidz
+canal.ultra.tainment | Canal Ultra Tainment
+canal.unicable.m.xico | Canal Unicable (México)
+canal.unicanal | Canal Unicanal
+canal.universal.cinema | Canal Universal Cinema
+canal.universal.comedy | Canal Universal Comedy
+canal.universal.crime | Canal Universal Crime
+canal.universal.premiere | Canal Universal Premiere
+canal.universal.reality | Canal Universal Reality
+canal.universal.tv.m.xico | Canal Universal TV (México)
+canal.universal.tv.panregional | Canal Universal TV (Panregional)
+canal.universo | Canal Universo
+canal.univisi.n.latinoam.rica | Canal Univisión (Latinoamérica)
+canal.univision.tlnovelas | Canal Univision TLNovelas
+canal.usa.network.latinoam.rica | Canal USA Network (Latinoamérica)
+canal.ve.plus.estados.unidos | Canal Ve Plus (Estados Unidos)
+canal.ve.plus.latinoam.rica | Canal Ve Plus (Latinoamérica)
+canal.v.a.x | Canal Vía X
+canal.vibra.tv | Canal Vibra TV
+canal.video.rola | Canal Video Rola
+canal.viendomovies | Canal ViendoMovies
+canal.vtv.honduras.vica.tv | Canal VTV Honduras (Vica TV)
+canal.wapa.2.deportes | Canal WAPA 2 Deportes
+canal.wapa.tv | Canal WAPA-TV
+canal.warner.tv.espa.a | Canal Warner TV (España)
+canal.warner.tv.chile | Canal Warner TV (Chile)
+canal.warner.tv.m.xico | Canal Warner TV (México)
+canal.warner.tv.panregional | Canal Warner TV (Panregional)
+canal.warner.tv.sur | Canal Warner TV (Sur)
+canal.willax.tv | Canal Willax TV
+canal.wobi | Canal WOBI
+canal.zona.latina | Canal Zona Latina
+canal.zoom.colombia | Canal ZOOM (Colombia)
+canal.zoomoo.latinoam.rica | Canal ZooMoo Latinoamérica
