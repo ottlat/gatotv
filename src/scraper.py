@@ -97,6 +97,26 @@ def extract_channel_images(link: BeautifulSoup) -> dict[str, str | None]:
     return {"logo": logo, "icon": icon or logo}
 
 
+def extract_page_channel_images(url: str) -> dict[str, str | None]:
+    """Lee el logotipo principal de la ficha de canal de GatoTV."""
+    try:
+        soup = get_soup(url)
+    except requests.RequestException as exc:
+        return {"logo": None, "icon": None}
+    picture = soup.select_one(".div_MainPicture")
+    image = picture.find("img") if picture else None
+    if not image:
+        image = soup.find("meta", attrs={"property": "og:image"})
+        value = image.get("content") if image else None
+    else:
+        value = image.get("data-src") or image.get("data-original") or image.get("src")
+    if value:
+        value = urljoin(url, clean(value))
+        if re.match(r"^https?://", value, re.I):
+            return {"logo": value, "icon": value}
+    return {"logo": None, "icon": None}
+
+
 def get_soup(url: str) -> BeautifulSoup:
     response = requests.get(url, headers=HEADERS, timeout=40)
     response.raise_for_status()
@@ -264,6 +284,21 @@ def scrape() -> None:
 
     if not channels:
         raise RuntimeError("No se encontraron enlaces de canales en la guía completa de GatoTV.")
+
+    # La guía completa no siempre incluye <img> dentro de los enlaces.
+    # En ese caso recuperamos el logo principal de cada ficha de canal.
+    missing_images = [(name, url) for name, url in channels if not channel_images.get((name, url), {}).get("logo")]
+    if missing_images:
+        with ThreadPoolExecutor(max_workers=12) as pool:
+            image_futures = {pool.submit(extract_page_channel_images, url): (name, url) for name, url in missing_images}
+            for future in as_completed(image_futures):
+                key = image_futures[future]
+                try:
+                    found_images = future.result()
+                    if found_images.get("logo"):
+                        channel_images[key] = found_images
+                except Exception as exc:
+                    print(f"AVISO: no se pudo obtener el logo de {key[0]}: {exc}", file=sys.stderr)
 
     print(
         f"Canales encontrados: {len(channels)}. "
