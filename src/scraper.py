@@ -108,6 +108,10 @@ def extract_page_channel_images(url: str) -> dict[str, str | None]:
     if not image:
         image = soup.find("meta", attrs={"property": "og:image"})
         value = image.get("content") if image else None
+        if value:
+            value = urljoin(url, clean(value))
+            if not re.match(r"^https?://", value, re.I) or not re.search(r"(?:imagenes\\.gatotv\\.com/.+(?:logo|canal)|/logos?/)", value, re.I):
+                value = None
     else:
         value = image.get("data-src") or image.get("data-original") or image.get("src")
     if value:
