@@ -21,7 +21,7 @@ IPTV Pro y otros reproductores compatibles adaptan la hora UTC a la zona horaria
 
 ## Imágenes de canales
 
-El extractor intenta obtener los logotipos e iconos desde los atributos de imagen disponibles en los enlaces de canales de GatoTV. El catálogo `channels.json` expone ambos campos dentro de `images`. Cuando hay una imagen válida, el XMLTV incluye `<icon src="..."/>` dentro de `<channel>`.
+El extractor intenta obtener los logotipos e iconos desde los enlaces de la guía y desde la imagen principal de cada ficha de canal de GatoTV. El catálogo `channels.json` expone ambos campos dentro de `images`. Cuando hay una imagen válida, el XMLTV incluye `<icon src="..."/>` dentro de `<channel>`.
 
 Si GatoTV no proporciona una imagen para un canal, el catálogo conserva el campo como `null` y el XML no inventa una URL.
 
