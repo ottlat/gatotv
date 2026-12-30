@@ -182,7 +182,7 @@ def channel_programmes(url: str, day: date, source_tz: ZoneInfo = TZ) -> tuple[l
     except requests.RequestException as exc:
         return [], f"{url}: {exc}"
 
-    base_url = re.sub(r"/\\d{4}-\\d{2}-\\d{2}/?$", "", url).rstrip("/")
+    base_url = url.rsplit("/", 1)[0].rstrip("/")
     page_images = extract_page_channel_images(soup, url)
     if page_images.get("logo"):
         CHANNEL_IMAGE_CACHE[base_url] = page_images
