@@ -4,12 +4,13 @@ from __future__ import annotations
 
 import gzip
 import html
+import json
 import os
 import re
 import sys
 import tempfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import urljoin
 from zoneinfo import ZoneInfo
@@ -23,8 +24,8 @@ GUIDE_URL = f"{BASE_URL}/guia_tv/completa"
 TZ_NAME = os.getenv("EPG_TIMEZONE", "America/Lima")
 TZ = ZoneInfo(TZ_NAME)
 # GatoTV mezcla señales regionales. Las fichas identificadas por país se
-# interpretan en la zona horaria de esa señal y luego se convierten a Perú.
-# Los canales sin país explícito se dejan en la referencia de Perú: no se
+# interpretan en la zona horaria de esa señal y luego se convierten a UTC.
+# Los canales sin país explícito se interpretan en America/Lima: no se
 # inventa un desfase para señales panregionales o ambiguas.
 COUNTRY_TIMEZONES = {
     "chile": "America/Santiago",
@@ -57,7 +58,7 @@ COUNTRY_TIMEZONES = {
 }
 OUT = Path("public")
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (compatible; GatoTV-EPG/1.0; +https://github.com/ottlat/epg-gatotv)",
+    "User-Agent": "Mozilla/5.0 (compatible; GatoTV-EPG/2.0; +https://github.com/ottlat/gatotv)",
     "Accept-Language": "es-PE,es;q=0.9,en;q=0.8",
 }
 CLOCK_RE = re.compile(r"^\s*(\d{1,2}:\d{2})\s+(\d{1,2}:\d{2})\s+(.+?)\s*$")
@@ -65,6 +66,35 @@ CLOCK_RE = re.compile(r"^\s*(\d{1,2}:\d{2})\s+(\d{1,2}:\d{2})\s+(.+?)\s*$")
 
 def clean(value: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(value or "")).strip()
+
+
+def extract_channel_images(link: BeautifulSoup) -> dict[str, str | None]:
+    """Obtiene logo e icono del canal desde los atributos disponibles en GatoTV."""
+    def valid_url(value: str | None) -> str | None:
+        value = clean(value or "").strip().strip("\\\"'")
+        if not value or value.startswith("data:"):
+            return None
+        if value.startswith("//"):
+            value = "https:" + value
+        elif value.startswith("/"):
+            value = urljoin(BASE_URL, value)
+        if not re.match(r"^https?://", value, re.I):
+            return None
+        return value
+
+    image = link.find("img")
+    logo = None
+    icon = None
+    if image:
+        logo = valid_url(image.get("data-logo") or image.get("data-src") or image.get("data-original") or image.get("data-lazy-src") or image.get("src"))
+        icon = valid_url(image.get("data-icon") or image.get("data-favicon"))
+        if not logo and image.get("srcset"):
+            candidates = clean(image.get("srcset", "")).split(",")
+            if candidates:
+                logo = valid_url(candidates[-1].strip().split(" ")[0])
+    logo = logo or valid_url(link.get("data-logo") or link.get("data-image") or link.get("data-src") or link.get("data-icon"))
+    icon = icon or valid_url(link.get("data-icon")) or logo
+    return {"logo": logo, "icon": icon or logo}
 
 
 def get_soup(url: str) -> BeautifulSoup:
@@ -184,9 +214,9 @@ def channel_programmes(url: str, day: date, source_tz: ZoneInfo = TZ) -> tuple[l
             stop += timedelta(days=1)
         if stop - start > timedelta(hours=12):
             continue
-        # XMLTV se publica siempre con offsets de la zona de Perú.
-        start = start.astimezone(TZ)
-        stop = stop.astimezone(TZ)
+        # XMLTV se publica siempre en UTC, conservando el instante real.
+        start = start.astimezone(timezone.utc)
+        stop = stop.astimezone(timezone.utc)
         found.append((start, stop, title))
 
     unique = []
@@ -215,6 +245,7 @@ def scrape() -> None:
     days = [guide_day + timedelta(days=offset) for offset in range(3)]
 
     channels = []
+    channel_images: dict[tuple[str, str], dict[str, str | None]] = {}
     seen_urls = set()
     for link in guide.select("a[href*='/canal/']"):
         href = link.get("href", "")
@@ -229,6 +260,7 @@ def scrape() -> None:
             continue
         seen_urls.add(url)
         channels.append((name, url))
+        channel_images[(name, url)] = extract_channel_images(link)
 
     if not channels:
         raise RuntimeError("No se encontraron enlaces de canales en la guía completa de GatoTV.")
@@ -294,6 +326,7 @@ def scrape() -> None:
     used_ids = set()
     channel_count = 0
     programme_count = 0
+    catalog_channels = []
 
     # Escribimos en orden estable de canal y fecha, no en orden de descarga.
     for name, base_url in channels:
@@ -316,6 +349,12 @@ def scrape() -> None:
 
         channel = etree.SubElement(root, "channel", id=channel_id)
         etree.SubElement(channel, "display-name").text = name
+        images = channel_images.get((name, base_url), {})
+        logo = images.get("logo")
+        icon = images.get("icon") or logo
+        if logo or icon:
+            etree.SubElement(channel, "icon", src=logo or icon)
+        catalog_channels.append({"id": channel_id, "name": name, "url": base_url, "images": {"logo": logo, "icon": icon}})
         for start, stop, title in all_programmes:
             programme = etree.SubElement(
                 root,
@@ -336,8 +375,13 @@ def scrape() -> None:
 
     xml_bytes = etree.tostring(root, xml_declaration=True, encoding="UTF-8", pretty_print=True)
     etree.fromstring(xml_bytes)
+    if re.search(rb'(?:start|stop)="[^"]+ (?!\\+0000)', xml_bytes):
+        raise RuntimeError("Se detectaron horarios que no están expresados en UTC (+0000).")
     OUT.mkdir(parents=True, exist_ok=True)
     atomic_write(OUT / "epg.xml", xml_bytes)
+    catalog = {"source": "GatoTV", "generated_at": datetime.now(timezone.utc).isoformat(), "timezone": "UTC", "channels": catalog_channels}
+    catalog_bytes = (json.dumps(catalog, ensure_ascii=False, indent=2) + "\\n").encode("utf-8")
+    atomic_write(OUT / "channels.json", catalog_bytes)
 
     import io
     compressed = io.BytesIO()
@@ -348,7 +392,7 @@ def scrape() -> None:
     print(
         f"EPG creada correctamente: {channel_count} canales, "
         f"{programme_count} programas, {len(days)} días "
-        f"({days[0]} a {days[-1]}), zona {TZ_NAME}."
+        f"({days[0]} a {days[-1]}), horarios UTC (+0000); origen predeterminado {TZ_NAME}."
     )
     if errors:
         print(f"Aviso: {len(errors)} fichas de canal no pudieron consultarse.")
