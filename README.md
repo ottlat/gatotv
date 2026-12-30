@@ -10,7 +10,7 @@ Generador automático de XMLTV desde [GatoTV - Guía completa](https://www.gatot
 
 ## Horarios
 
-Todos los horarios de `epg.xml` se publican en UTC con el desplazamiento `+0000), siguiendo el modelo de los proyectos Movistar.
+Todos los horarios de `epg.xml` se publican en UTC con el desplazamiento `+0000`, siguiendo el modelo de los proyectos Movistar.
 
 - Las fichas que identifican un país se interpretan usando la zona horaria IANA de ese país.
 - Los canales sin país explícito se interpretan en `America/Lima`, para no inventar un desplazamiento en señales panregionales o ambiguas.
