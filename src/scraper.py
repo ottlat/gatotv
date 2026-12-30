@@ -58,6 +58,9 @@ COUNTRY_TIMEZONES = {
 }
 OUT = Path("public")
 CHANNEL_IMAGE_CACHE: dict[str, dict[str, str | None]] = {}
+PROGRAM_LINKS: dict[str, str] = {}
+PROGRAM_LINK_IMAGES: dict[str, str] = {}
+PROGRAM_IMAGE_CACHE: dict[str, str | None] = {}
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; GatoTV-EPG/2.0; +https://github.com/ottlat/gatotv)",
     "Accept-Language": "es-PE,es;q=0.9,en;q=0.8",
@@ -124,6 +127,92 @@ def get_soup(url: str) -> BeautifulSoup:
     return BeautifulSoup(response.text, "html.parser")
 
 
+
+def normalized_program_name(value: str) -> str:
+    return clean(value).casefold().strip(" .:-")
+
+
+def collect_program_links(soup: BeautifulSoup, page_url: str) -> None:
+    """Recoge enlaces de fichas de programas y sus imágenes si están en la guía."""
+    path_re = re.compile(r"/(?:programa|serie|pelicula|película|telenovela|caricatura|documental|deporte|noticiero|evento)/", re.I)
+    for anchor in soup.select("a[href]"):
+        href = clean(anchor.get("href", ""))
+        if not href or not path_re.search(href):
+            continue
+        program_url = urljoin(page_url, href).split("#", 1)[0]
+        label = normalized_program_name(anchor.get_text(" ", strip=True))
+        if not label or len(label) > 180:
+            continue
+        PROGRAM_LINKS.setdefault(label, program_url)
+        image = anchor.find("img")
+        if image:
+            image_url = image.get("data-src") or image.get("data-original") or image.get("data-lazy-src") or image.get("src")
+            if image_url:
+                image_url = urljoin(page_url, clean(image_url))
+                if re.match(r"^https?://", image_url, re.I):
+                    PROGRAM_LINK_IMAGES.setdefault(program_url, image_url)
+
+
+def extract_program_page_image(soup: BeautifulSoup, page_url: str) -> str | None:
+    """Extrae la imagen representativa de una ficha de programa de GatoTV."""
+    candidates = []
+    for attrs in (
+        {"property": "og:image"},
+        {"name": "twitter:image"},
+        {"property": "twitter:image"},
+    ):
+        meta = soup.find("meta", attrs=attrs)
+        if meta and meta.get("content"):
+            candidates.append(meta.get("content"))
+    for selector in (
+        ".div_MainPicture img",
+        ".div_ProgramPicture img",
+        ".div_ProgramImage img",
+        "article img",
+        "main img",
+    ):
+        image = soup.select_one(selector)
+        if image:
+            candidates.extend([
+                image.get("data-src"),
+                image.get("data-original"),
+                image.get("data-lazy-src"),
+                image.get("src"),
+            ])
+    for value in candidates:
+        value = clean(value or "")
+        if not value or value.startswith("data:"):
+            continue
+        value = urljoin(page_url, value)
+        if re.match(r"^https?://", value, re.I):
+            return value
+    return None
+
+
+def fetch_program_page_image(program_url: str) -> tuple[str, str | None, str | None]:
+    """Descarga una ficha de programa y devuelve su imagen sin interrumpir la EPG."""
+    try:
+        soup = get_soup(program_url)
+        image_url = extract_program_page_image(soup, program_url)
+        return program_url, image_url, None
+    except requests.RequestException as exc:
+        return program_url, None, str(exc)
+
+
+def program_image_for_title(title: str) -> str | None:
+    """Asocia el título de la parrilla con la ficha enlazada del programa."""
+    normalized = normalized_program_name(title)
+    matches = [
+        (label, url)
+        for label, url in PROGRAM_LINKS.items()
+        if normalized == label or normalized.startswith(label + " ") or normalized.startswith(label + ":")
+    ]
+    if not matches:
+        return None
+    _, program_url = max(matches, key=lambda item: len(item[0]))
+    return PROGRAM_IMAGE_CACHE.get(program_url) or PROGRAM_LINK_IMAGES.get(program_url)
+
+
 def parse_clock(value: str, day: date, source_tz: ZoneInfo = TZ) -> datetime | None:
     match = re.fullmatch(r"(\d{1,2}):(\d{2})", clean(value))
     if not match:
@@ -183,6 +272,7 @@ def channel_programmes(url: str, day: date, source_tz: ZoneInfo = TZ) -> tuple[l
         return [], f"{url}: {exc}"
 
     base_url = url.rsplit("/", 1)[0].rstrip("/")
+    collect_program_links(soup, url)
     page_images = extract_page_channel_images(soup, url)
     if page_images.get("logo"):
         CHANNEL_IMAGE_CACHE[base_url] = page_images
@@ -316,6 +406,20 @@ def scrape() -> None:
             if error:
                 errors.append(error)
 
+
+    # Descargamos una sola vez cada ficha de programa enlazada y reutilizamos su imagen.
+    unique_program_urls = sorted(set(PROGRAM_LINKS.values()))
+    print(f"Fichas de programas enlazadas: {len(unique_program_urls)}. Buscando portadas...")
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        image_futures = [pool.submit(fetch_program_page_image, program_url) for program_url in unique_program_urls]
+        for future in as_completed(image_futures):
+            program_url, image_url, error = future.result()
+            PROGRAM_IMAGE_CACHE[program_url] = image_url
+            if error:
+                print(f"AVISO imagen de programa {program_url}: {error}", file=sys.stderr)
+    program_images_found = sum(1 for image_url in PROGRAM_IMAGE_CACHE.values() if image_url)
+    print(f"Portadas de programas recuperadas: {program_images_found}/{len(unique_program_urls)} fichas.")
+
     # Reutilizamos las fichas ya descargadas para extraer logos sin hacer peticiones adicionales.
     for name, base_url in channels:
         if not channel_images.get((name, base_url), {}).get("logo"):
@@ -397,6 +501,9 @@ def scrape() -> None:
                 channel=channel_id,
             )
             etree.SubElement(programme, "title", lang="es").text = title
+            programme_image = program_image_for_title(title)
+            if programme_image:
+                etree.SubElement(programme, "icon", src=programme_image)
             programme_count += 1
         channel_count += 1
 
@@ -426,7 +533,8 @@ def scrape() -> None:
     print(
         f"EPG creada correctamente: {channel_count} canales, "
         f"{programme_count} programas, {len(days)} días "
-        f"({days[0]} a {days[-1]}), horarios UTC (+0000); origen predeterminado {TZ_NAME}."
+        f"({days[0]} a {days[-1]}), horarios UTC (+0000); origen predeterminado {TZ_NAME}; "
+        f"{program_images_found} fichas de programas con portada disponible."
     )
     if errors:
         print(f"Aviso: {len(errors)} fichas de canal no pudieron consultarse.")
