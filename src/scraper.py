@@ -57,6 +57,7 @@ COUNTRY_TIMEZONES = {
     "españa": "Europe/Madrid",
 }
 OUT = Path("public")
+CHANNEL_IMAGE_CACHE: dict[str, dict[str, str | None]] = {}
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (compatible; GatoTV-EPG/2.0; +https://github.com/ottlat/gatotv)",
     "Accept-Language": "es-PE,es;q=0.9,en;q=0.8",
@@ -97,12 +98,8 @@ def extract_channel_images(link: BeautifulSoup) -> dict[str, str | None]:
     return {"logo": logo, "icon": icon or logo}
 
 
-def extract_page_channel_images(url: str) -> dict[str, str | None]:
-    """Lee el logotipo principal de la ficha de canal de GatoTV."""
-    try:
-        soup = get_soup(url)
-    except requests.RequestException as exc:
-        return {"logo": None, "icon": None}
+def extract_page_channel_images(soup: BeautifulSoup, url: str) -> dict[str, str | None]:
+    """Lee el logotipo principal de la ficha de canal ya descargada."""
     picture = soup.select_one(".div_MainPicture")
     image = picture.find("img") if picture else None
     if not image:
@@ -184,6 +181,11 @@ def channel_programmes(url: str, day: date, source_tz: ZoneInfo = TZ) -> tuple[l
         soup = get_soup(url)
     except requests.RequestException as exc:
         return [], f"{url}: {exc}"
+
+    base_url = re.sub(r"/\\d{4}-\\d{2}-\\d{2}/?$", "", url).rstrip("/")
+    page_images = extract_page_channel_images(soup, url)
+    if page_images.get("logo"):
+        CHANNEL_IMAGE_CACHE[base_url] = page_images
 
     actual_day = get_page_day(soup)
     if actual_day and actual_day != day:
@@ -289,21 +291,6 @@ def scrape() -> None:
     if not channels:
         raise RuntimeError("No se encontraron enlaces de canales en la guía completa de GatoTV.")
 
-    # La guía completa no siempre incluye <img> dentro de los enlaces.
-    # En ese caso recuperamos el logo principal de cada ficha de canal.
-    missing_images = [(name, url) for name, url in channels if not channel_images.get((name, url), {}).get("logo")]
-    if missing_images:
-        with ThreadPoolExecutor(max_workers=12) as pool:
-            image_futures = {pool.submit(extract_page_channel_images, url): (name, url) for name, url in missing_images}
-            for future in as_completed(image_futures):
-                key = image_futures[future]
-                try:
-                    found_images = future.result()
-                    if found_images.get("logo"):
-                        channel_images[key] = found_images
-                except Exception as exc:
-                    print(f"AVISO: no se pudo obtener el logo de {key[0]}: {exc}", file=sys.stderr)
-
     print(
         f"Canales encontrados: {len(channels)}. "
         f"Consultando {len(days)} días: {', '.join(str(day) for day in days)}..."
@@ -328,6 +315,13 @@ def scrape() -> None:
             results.setdefault((name, base_url), {})[day] = programmes
             if error:
                 errors.append(error)
+
+    # Reutilizamos las fichas ya descargadas para extraer logos sin hacer peticiones adicionales.
+    for name, base_url in channels:
+        if not channel_images.get((name, base_url), {}).get("logo"):
+            cached_images = CHANNEL_IMAGE_CACHE.get(base_url)
+            if cached_images and cached_images.get("logo"):
+                channel_images[(name, base_url)] = cached_images
 
     # Exigimos una cantidad razonable de datos para CADA día. Si GatoTV falla
     # o aún no publica una fecha, no reemplazamos la EPG válida anterior.
