@@ -1,0 +1,4237 @@
+{
+  "source": "GatoTV",
+  "generated_at": "2026-12-30T16:30:03.137814+00:00",
+  "timezone": "UTC",
+  "channels": [
+    {
+      "id": "canal.1.colombia",
+      "name": "Canal 1 (Colombia)",
+      "url": "https://www.gatotv.com/canal/1_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/1_colombia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/1_colombia.png"
+      }
+    },
+    {
+      "id": "canal.azteca.uno",
+      "name": "Canal Azteca Uno",
+      "url": "https://www.gatotv.com/canal/azteca_uno",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno.png"
+      }
+    },
+    {
+      "id": "canal.azteca.uno.2.horas",
+      "name": "Canal Azteca Uno -2 Horas",
+      "url": "https://www.gatotv.com/canal/azteca_uno_2h",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/azteca_uno.png"
+      }
+    },
+    {
+      "id": "canal.la.1",
+      "name": "Canal La 1",
+      "url": "https://www.gatotv.com/canal/la_1",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/la_1.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/la_1.png"
+      }
+    },
+    {
+      "id": "canal.2.de.el.salvador",
+      "name": "Canal 2 de El Salvador",
+      "url": "https://www.gatotv.com/canal/2_de_el_salvador",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/2_el_salvador.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/2_el_salvador.png"
+      }
+    },
+    {
+      "id": "canal.2.de.m.xico.canal.las.estrellas.xew",
+      "name": "Canal 2 de México (Canal Las Estrellas - XEW)",
+      "url": "https://www.gatotv.com/canal/de_las_estrellas_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas.png"
+      }
+    },
+    {
+      "id": "canal.2.de.nicaragua.televicentro",
+      "name": "Canal 2 de Nicaragua (Televicentro)",
+      "url": "https://www.gatotv.com/canal/2_de_nicaragua_televicentro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/2_de_nicaragua.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/2_de_nicaragua.png"
+      }
+    },
+    {
+      "id": "canal.2.de.panam.tvn.2",
+      "name": "Canal 2 de Panamá (TVN-2)",
+      "url": "https://www.gatotv.com/canal/2_de_panama",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/2_de_panama.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/2_de_panama.png"
+      }
+    },
+    {
+      "id": "canal.2.de.rep.blica.dominicana.teleantillas",
+      "name": "Canal 2 de República Dominicana (Teleantillas)",
+      "url": "https://www.gatotv.com/canal/2_de_republica_dominicana_teleantillas",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/2_de_republica_dominicana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/2_de_republica_dominicana.png"
+      }
+    },
+    {
+      "id": "canal.la.2",
+      "name": "Canal La 2",
+      "url": "https://www.gatotv.com/canal/la_2",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/la_2.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/la_2.png"
+      }
+    },
+    {
+      "id": "canal.3.de.guatemala",
+      "name": "Canal 3 de Guatemala",
+      "url": "https://www.gatotv.com/canal/3_de_guatemala",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/3_de_guatemala.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/3_de_guatemala.png"
+      }
+    },
+    {
+      "id": "canal.antena.3.de.espa.a",
+      "name": "Canal Antena 3 de España",
+      "url": "https://www.gatotv.com/canal/antena_3_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/antena_3.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/antena_3.png"
+      }
+    },
+    {
+      "id": "canal.4.de.costa.rica",
+      "name": "Canal 4 de Costa Rica",
+      "url": "https://www.gatotv.com/canal/4_de_costa_rica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/4_de_costa_rica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/4_de_costa_rica.png"
+      }
+    },
+    {
+      "id": "canal.4.de.el.salvador",
+      "name": "Canal 4 de El Salvador",
+      "url": "https://www.gatotv.com/canal/4_de_el_salvador",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/4_el_salvador.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/4_el_salvador.png"
+      }
+    },
+    {
+      "id": "canal.4.de.guadalajara.m.xico",
+      "name": "Canal 4 de Guadalajara (México)",
+      "url": "https://www.gatotv.com/canal/4_guadalajara",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/4_de_guadalajara.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/4_de_guadalajara.png"
+      }
+    },
+    {
+      "id": "canal.cuatro.de.espa.a",
+      "name": "Canal Cuatro de España",
+      "url": "https://www.gatotv.com/canal/cuatro_de_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cuatro_de_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cuatro_de_espana.png"
+      }
+    },
+    {
+      "id": "canal.rts",
+      "name": "Canal RTS",
+      "url": "https://www.gatotv.com/canal/rts",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/rts.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/rts.png"
+      }
+    },
+    {
+      "id": "canal.5.de.m.xico.xhgc",
+      "name": "Canal 5 de México (XHGC)",
+      "url": "https://www.gatotv.com/canal/5_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/5_de_mexico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/5_de_mexico.png"
+      }
+    },
+    {
+      "id": "canal.5.de.rep.blica.dominicana.telemicro",
+      "name": "Canal 5 de República Dominicana (Telemicro)",
+      "url": "https://www.gatotv.com/canal/5_de_republica_dominicana_telemicro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/5_republica_dominicana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/5_republica_dominicana.png"
+      }
+    },
+    {
+      "id": "canal.5.el.l.der.honduras",
+      "name": "Canal 5 El Líder (Honduras)",
+      "url": "https://www.gatotv.com/canal/5_el_lider_honduras",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/5_de_honduras.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/5_de_honduras.png"
+      }
+    },
+    {
+      "id": "canal.telecinco",
+      "name": "Canal Telecinco",
+      "url": "https://www.gatotv.com/canal/telecinco",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telecinco.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telecinco.png"
+      }
+    },
+    {
+      "id": "canal.6.de.costa.rica",
+      "name": "Canal 6 de Costa Rica",
+      "url": "https://www.gatotv.com/canal/6_de_costa_rica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/6_de_costa_rica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/6_de_costa_rica.png"
+      }
+    },
+    {
+      "id": "canal.6.de.el.salvador",
+      "name": "Canal 6 de El Salvador",
+      "url": "https://www.gatotv.com/canal/6_de_el_salvador",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/6_el_salvador.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/6_el_salvador.png"
+      }
+    },
+    {
+      "id": "canal.6.de.puerto.rico.wipr.tv",
+      "name": "Canal 6 de Puerto Rico (WIPR-TV)",
+      "url": "https://www.gatotv.com/canal/6_de_puerto_rico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/6_de_puerto_rico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/6_de_puerto_rico.png"
+      }
+    },
+    {
+      "id": "canal.la.sexta",
+      "name": "Canal La Sexta",
+      "url": "https://www.gatotv.com/canal/la_sexta",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/la_sexta.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/la_sexta.png"
+      }
+    },
+    {
+      "id": "canal.7.de.antena.latina.rep.blica.dominicana",
+      "name": "Canal 7 de Antena Latina (República Dominicana)",
+      "url": "https://www.gatotv.com/canal/7_republica_dominicana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/7_republica_dominicana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/7_republica_dominicana.png"
+      }
+    },
+    {
+      "id": "canal.7.de.costa.rica.teletica",
+      "name": "Canal 7 de Costa Rica (Teletica)",
+      "url": "https://www.gatotv.com/canal/7_de_costa_rica_teletica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/7_de_costa_rica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/7_de_costa_rica.png"
+      }
+    },
+    {
+      "id": "canal.7.de.guatemala",
+      "name": "Canal 7 de Guatemala",
+      "url": "https://www.gatotv.com/canal/7_de_guatemala",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/7_de_guatemala.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/7_de_guatemala.png"
+      }
+    },
+    {
+      "id": "canal.7.de.puerto.rico.teleisla",
+      "name": "Canal 7 de Puerto Rico (teleisla)",
+      "url": "https://www.gatotv.com/canal/7_de_puerto_rico_teleisla",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/7_de_puerto_rico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/7_de_puerto_rico.png"
+      }
+    },
+    {
+      "id": "canal.azteca.7.m.xico",
+      "name": "Canal Azteca 7 (México)",
+      "url": "https://www.gatotv.com/canal/azteca_7",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/azteca_7.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/azteca_7.png"
+      }
+    },
+    {
+      "id": "canal.9.de.color.visi.n.rep.blica.dominicana",
+      "name": "Canal 9 de Color Visión (República Dominicana)",
+      "url": "https://www.gatotv.com/canal/9_republica_dominicana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/9_republica_dominicana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/9_republica_dominicana.png"
+      }
+    },
+    {
+      "id": "canal.9.de.honduras.vica",
+      "name": "Canal 9 de Honduras (Vica)",
+      "url": "https://www.gatotv.com/canal/9_de_honduras_vica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/9_de_honduras.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/9_de_honduras.png"
+      }
+    },
+    {
+      "id": "canal.9.de.m.xico.xeq.tdt",
+      "name": "Canal 9 de México (XEQ-TDT)",
+      "url": "https://www.gatotv.com/canal/9_de_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/9_de_mexico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/9_de_mexico.png"
+      }
+    },
+    {
+      "id": "canal.9.de.panam.tvmax",
+      "name": "Canal 9 de Panamá (TVMax)",
+      "url": "https://www.gatotv.com/canal/tvmax",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/9_de_panama.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/9_de_panama.png"
+      }
+    },
+    {
+      "id": "canal.9.noticias.paraguay",
+      "name": "Canal 9 Noticias (Paraguay)",
+      "url": "https://www.gatotv.com/canal/canal_9_noticias_paraguay",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/9_de_paraguay.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/9_de_paraguay.png"
+      }
+    },
+    {
+      "id": "canal.tc.televisi.n",
+      "name": "Canal TC Televisión",
+      "url": "https://www.gatotv.com/canal/tc_television",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tc_television.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tc_television.png"
+      }
+    },
+    {
+      "id": "canal.11.de.costa.rica",
+      "name": "Canal 11 de Costa Rica",
+      "url": "https://www.gatotv.com/canal/11_de_costa_rica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/11_de_costa_rica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/11_de_costa_rica.png"
+      }
+    },
+    {
+      "id": "canal.11.de.guatemala",
+      "name": "Canal 11 de Guatemala",
+      "url": "https://www.gatotv.com/canal/11_de_guatemala",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/11_de_guatemala.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/11_de_guatemala.png"
+      }
+    },
+    {
+      "id": "canal.11.de.m.xico",
+      "name": "Canal 11 de México",
+      "url": "https://www.gatotv.com/canal/11_de_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/once_tv_mexico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/once_tv_mexico.png"
+      }
+    },
+    {
+      "id": "canal.telesistema.11.rep.blica.dominicana",
+      "name": "Canal Telesistema 11 (República Dominicana)",
+      "url": "https://www.gatotv.com/canal/telesistema_11",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telesistemas_11.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telesistemas_11.png"
+      }
+    },
+    {
+      "id": "canal.12.de.el.salvador",
+      "name": "Canal 12 de El Salvador",
+      "url": "https://www.gatotv.com/canal/12_de_el_salvador",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/12_el_salvador.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/12_el_salvador.png"
+      }
+    },
+    {
+      "id": "canal.13.de.argentina.el.trece",
+      "name": "Canal 13 de Argentina (El Trece)",
+      "url": "https://www.gatotv.com/canal/13_de_argentina",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_argentina.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_argentina.png"
+      }
+    },
+    {
+      "id": "canal.13.de.chile",
+      "name": "Canal 13 de Chile",
+      "url": "https://www.gatotv.com/canal/13_de_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_chile.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_chile.png"
+      }
+    },
+    {
+      "id": "canal.13.de.colombia.trece",
+      "name": "Canal 13 de Colombia (Trece)",
+      "url": "https://www.gatotv.com/canal/13_de_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_colombia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_colombia.png"
+      }
+    },
+    {
+      "id": "canal.13.de.costa.rica",
+      "name": "Canal 13 de Costa Rica",
+      "url": "https://www.gatotv.com/canal/13_de_costa_rica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_costa_rica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_costa_rica.png"
+      }
+    },
+    {
+      "id": "canal.13.de.guatemala",
+      "name": "Canal 13 de Guatemala",
+      "url": "https://www.gatotv.com/canal/13_de_guatemala",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_guatemala.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_guatemala.png"
+      }
+    },
+    {
+      "id": "canal.13.de.nicaragua.viva.nicaragua",
+      "name": "Canal 13 de Nicaragua (Viva Nicaragua)",
+      "url": "https://www.gatotv.com/canal/13_de_nicaragua",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_nicaragua.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_nicaragua.png"
+      }
+    },
+    {
+      "id": "canal.13.de.puerto.rico.teleoro",
+      "name": "Canal 13 de Puerto Rico (Teleoro)",
+      "url": "https://www.gatotv.com/canal/13_de_puerto_rico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_puerto_rico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_puerto_rico.png"
+      }
+    },
+    {
+      "id": "canal.telecentro.13.de.rep.blica.dominicana",
+      "name": "Canal Telecentro (13 de República Dominicana)",
+      "url": "https://www.gatotv.com/canal/13_de_republica_dominicana_telecentro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_republica_dominicana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_republica_dominicana.png"
+      }
+    },
+    {
+      "id": "canal.14.de.m.xico",
+      "name": "Canal 14 de México",
+      "url": "https://www.gatotv.com/canal/14_de_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/14_de_mexico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/14_de_mexico.png"
+      }
+    },
+    {
+      "id": "canal.15.digital.quince.telemicro.rep.blica.dominicana",
+      "name": "Canal 15 (Digital Quince Telemicro) (República Dominicana)",
+      "url": "https://www.gatotv.com/canal/15_republica_dominicana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/15_republica_dominicana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/15_republica_dominicana.png"
+      }
+    },
+    {
+      "id": "canal.teleislas",
+      "name": "Canal Teleislas",
+      "url": "https://www.gatotv.com/canal/teleislas",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/teleislas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/teleislas.png"
+      }
+    },
+    {
+      "id": "canal.21.de.el.salvador.megavisi.n",
+      "name": "Canal 21 de El Salvador (Megavisión)",
+      "url": "https://www.gatotv.com/canal/21_el_salvador",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/21_el_salvador.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/21_el_salvador.png"
+      }
+    },
+    {
+      "id": "canal.22.de.m.xico",
+      "name": "Canal 22 de México",
+      "url": "https://www.gatotv.com/canal/22_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/22_de_mexico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/22_de_mexico.png"
+      }
+    },
+    {
+      "id": "canal.tn23",
+      "name": "Canal TN23",
+      "url": "https://www.gatotv.com/canal/tn23",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tn_23.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tn_23.png"
+      }
+    },
+    {
+      "id": "canal.guatevisi.n",
+      "name": "Canal Guatevisión",
+      "url": "https://www.gatotv.com/canal/guatevision",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/guatevision.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/guatevision.png"
+      }
+    },
+    {
+      "id": "canal.27.de.guatemala",
+      "name": "Canal 27 de Guatemala",
+      "url": "https://www.gatotv.com/canal/27_de_guatemala",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/27_de_guatemala.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/27_de_guatemala.png"
+      }
+    },
+    {
+      "id": "canal.29.de.teleuniverso.rep.blica.dominicana",
+      "name": "Canal 29 de TeleUniverso (República Dominicana)",
+      "url": "https://www.gatotv.com/canal/29_republica_dominicana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/29_republica_dominicana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/29_republica_dominicana.png"
+      }
+    },
+    {
+      "id": "canal.azteca.guatemala",
+      "name": "Canal Azteca Guatemala",
+      "url": "https://www.gatotv.com/canal/azteca_guatemala",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/azteca_guate.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/azteca_guate.png"
+      }
+    },
+    {
+      "id": "canal.37.de.rep.blica.dominicana.cdn",
+      "name": "Canal 37 de República Dominicana (CDN)",
+      "url": "https://www.gatotv.com/canal/37_republica_dominicana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/37_de_republica_dominicana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/37_de_republica_dominicana.png"
+      }
+    },
+    {
+      "id": "canal.extra.tv.42.de.costa.rica",
+      "name": "Canal Extra TV 42 de Costa Rica",
+      "url": "https://www.gatotv.com/canal/extra_tv_42_de_costa_rica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/extra_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/extra_tv.png"
+      }
+    },
+    {
+      "id": "canal.vamos",
+      "name": "Canal #Vamos",
+      "url": "https://www.gatotv.com/canal/_vamos",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/m_vamos.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/m_vamos.png"
+      }
+    },
+    {
+      "id": "canal.hola.tv",
+      "name": "Canal ¡HOLA! TV",
+      "url": "https://www.gatotv.com/canal/hola_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hola_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hola_tv.png"
+      }
+    },
+    {
+      "id": "canal.13.de.paraguay.trece",
+      "name": "Canal 13 de Paraguay (Trece)",
+      "url": "https://www.gatotv.com/canal/13_de_paraguay",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_paraguay.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/13_de_paraguay.png"
+      }
+    },
+    {
+      "id": "canal.24.horas.chile",
+      "name": "Canal 24 Horas (Chile)",
+      "url": "https://www.gatotv.com/canal/24_horas_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/24_horas_chile.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/24_horas_chile.png"
+      }
+    },
+    {
+      "id": "canal.24.horas.tve",
+      "name": "Canal 24 Horas (TVE)",
+      "url": "https://www.gatotv.com/canal/24_horas_tve",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/24_horas_tve.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/24_horas_tve.png"
+      }
+    },
+    {
+      "id": "canal.4.de.monterrey.xefb.tdt",
+      "name": "Canal 4 de Monterrey (XEFB-TDT)",
+      "url": "https://www.gatotv.com/canal/4_de_monterrey",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/4_de_monterrey.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/4_de_monterrey.png"
+      }
+    },
+    {
+      "id": "canal.a.e.chile",
+      "name": "Canal A&E (Chile)",
+      "url": "https://www.gatotv.com/canal/a_y_e_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/a_y_e_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/a_y_e_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.a.e.m.xico",
+      "name": "Canal A&E (México)",
+      "url": "https://www.gatotv.com/canal/a_y_e_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/a_y_e_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/a_y_e_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.a.e.panregional",
+      "name": "Canal A&E (Panregional)",
+      "url": "https://www.gatotv.com/canal/a_and_e_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/a_y_e_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/a_y_e_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.a",
+      "name": "Canal a+",
+      "url": "https://www.gatotv.com/canal/a_mas",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/a_mas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/a_mas.png"
+      }
+    },
+    {
+      "id": "canal.a.guate",
+      "name": "Canal A+ Guate",
+      "url": "https://www.gatotv.com/canal/a_mas_guate",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/a_mas_guate.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/a_mas_guate.png"
+      }
+    },
+    {
+      "id": "canal.a3cine",
+      "name": "Canal A3CINE",
+      "url": "https://www.gatotv.com/canal/a3cine",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/a3cine.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/a3cine.png"
+      }
+    },
+    {
+      "id": "canal.adn.noticias",
+      "name": "Canal ADN Noticias",
+      "url": "https://www.gatotv.com/canal/adn_noticias",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/adn_noticias.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/adn_noticias.png"
+      }
+    },
+    {
+      "id": "canal.adrenalina.sports.network",
+      "name": "Canal Adrenalina Sports Network",
+      "url": "https://www.gatotv.com/canal/adrenalina_sports_network",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/adrenalina_sports_network.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/adrenalina_sports_network.png"
+      }
+    },
+    {
+      "id": "canal.adult.swim.m.xico",
+      "name": "Canal Adult Swim (México)",
+      "url": "https://www.gatotv.com/canal/adult_swim_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/adult_swim.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/adult_swim.png"
+      }
+    },
+    {
+      "id": "canal.adult.swim.panregional",
+      "name": "Canal Adult Swim (Panregional)",
+      "url": "https://www.gatotv.com/canal/adult_swim_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/adult_swim.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/adult_swim.png"
+      }
+    },
+    {
+      "id": "canal.agrotendencia.tv",
+      "name": "Canal Agrotendencia TV",
+      "url": "https://www.gatotv.com/canal/agrotendencia_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/agrotendencia_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/agrotendencia_tv.png"
+      }
+    },
+    {
+      "id": "canal.amc.colombia",
+      "name": "Canal AMC (Colombia)",
+      "url": "https://www.gatotv.com/canal/amc_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.amc.espa.a",
+      "name": "Canal AMC (España)",
+      "url": "https://www.gatotv.com/canal/amc_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_espana.png"
+      }
+    },
+    {
+      "id": "canal.amc.m.xico",
+      "name": "Canal AMC (México)",
+      "url": "https://www.gatotv.com/canal/amc_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.amc.break",
+      "name": "Canal AMC Break",
+      "url": "https://www.gatotv.com/canal/amc_break",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_break.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_break.png"
+      }
+    },
+    {
+      "id": "canal.amc.crime",
+      "name": "Canal AMC Crime",
+      "url": "https://www.gatotv.com/canal/amc_crime",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_crime.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_crime.png"
+      }
+    },
+    {
+      "id": "canal.amc.living.espa.a",
+      "name": "Canal AMC Living (España)",
+      "url": "https://www.gatotv.com/canal/amc_living_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_living_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/amc_living_espana.png"
+      }
+    },
+    {
+      "id": "canal.am.rica.televisi.n.per",
+      "name": "Canal América Televisión (Perú)",
+      "url": "https://www.gatotv.com/canal/america_television_peru",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/america_television_peru.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/america_television_peru.png"
+      }
+    },
+    {
+      "id": "canal.am.rica.tev",
+      "name": "Canal América TeVé",
+      "url": "https://www.gatotv.com/canal/america_teve",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/america_teve.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/america_teve.png"
+      }
+    },
+    {
+      "id": "canal.america.tv.argentina",
+      "name": "Canal America TV (Argentina)",
+      "url": "https://www.gatotv.com/canal/america_tv_argentina",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/america_tv_argentina.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/america_tv_argentina.png"
+      }
+    },
+    {
+      "id": "canal.animal.planet.m.xico",
+      "name": "Canal Animal Planet (México)",
+      "url": "https://www.gatotv.com/canal/animal_planet_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/animal_planet_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/animal_planet_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.animal.planet.panregional",
+      "name": "Canal Animal Planet (Panregional)",
+      "url": "https://www.gatotv.com/canal/animal_planet_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/animal_planet_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/animal_planet_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.animal.planet.sur",
+      "name": "Canal Animal Planet (Sur)",
+      "url": "https://www.gatotv.com/canal/animal_planet_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/animal_planet_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/animal_planet_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.antena.3",
+      "name": "Canal Antena 3",
+      "url": "https://www.gatotv.com/canal/antena_3",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/antena_3.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/antena_3.png"
+      }
+    },
+    {
+      "id": "canal.antigua.guatemala",
+      "name": "Canal Antigua (Guatemala)",
+      "url": "https://www.gatotv.com/canal/antigua",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/antigua.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/antigua.png"
+      }
+    },
+    {
+      "id": "canal.atreseries.espa.a",
+      "name": "Canal Atreseries (España)",
+      "url": "https://www.gatotv.com/canal/atreseries_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/atreseries.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/atreseries.png"
+      }
+    },
+    {
+      "id": "canal.atreseries.internacional",
+      "name": "Canal Atreseries (Internacional)",
+      "url": "https://www.gatotv.com/canal/atreseries_internacional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/atreseries.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/atreseries.png"
+      }
+    },
+    {
+      "id": "canal.atv",
+      "name": "Canal ATV",
+      "url": "https://www.gatotv.com/canal/atv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/atv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/atv.png"
+      }
+    },
+    {
+      "id": "canal.axn.andes",
+      "name": "Canal AXN (Andes)",
+      "url": "https://www.gatotv.com/canal/axn_andes",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/axn.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/axn.png"
+      }
+    },
+    {
+      "id": "canal.axn.espa.a",
+      "name": "Canal AXN (España)",
+      "url": "https://www.gatotv.com/canal/axn_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/axn.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/axn.png"
+      }
+    },
+    {
+      "id": "canal.axn.m.xico",
+      "name": "Canal AXN (México)",
+      "url": "https://www.gatotv.com/canal/axn_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/axn.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/axn.png"
+      }
+    },
+    {
+      "id": "canal.axn.sur",
+      "name": "Canal AXN (Sur)",
+      "url": "https://www.gatotv.com/canal/axn_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/axn.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/axn.png"
+      }
+    },
+    {
+      "id": "canal.axn.venezuela",
+      "name": "Canal AXN (Venezuela)",
+      "url": "https://www.gatotv.com/canal/axn_venezuela",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/axn.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/axn.png"
+      }
+    },
+    {
+      "id": "canal.axn.movies.espa.a",
+      "name": "Canal AXN Movies (España)",
+      "url": "https://www.gatotv.com/canal/axn_movies_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/axn_movies_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/axn_movies_espana.png"
+      }
+    },
+    {
+      "id": "canal.aym.sports",
+      "name": "Canal AYM Sports",
+      "url": "https://www.gatotv.com/canal/aym_sports",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/aym_sports.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/aym_sports.png"
+      }
+    },
+    {
+      "id": "canal.baby.tv.latinoam.rica",
+      "name": "Canal Baby TV (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/baby_tv_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/baby_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/baby_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.babyfirst.tv",
+      "name": "Canal BabyFirst TV",
+      "url": "https://www.gatotv.com/canal/babyfirst_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/babyfirst_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/babyfirst_tv.png"
+      }
+    },
+    {
+      "id": "canal.bandamax",
+      "name": "Canal Bandamax",
+      "url": "https://www.gatotv.com/canal/bandamax",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/bandamax.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/bandamax.png"
+      }
+    },
+    {
+      "id": "canal.bar.a.tv",
+      "name": "Canal Barça TV",
+      "url": "https://www.gatotv.com/canal/barca_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/barca_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/barca_tv.png"
+      }
+    },
+    {
+      "id": "canal.bbc.news.international",
+      "name": "Canal BBC News (International)",
+      "url": "https://www.gatotv.com/canal/bbc_news_international",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/bbc_news.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/bbc_news.png"
+      }
+    },
+    {
+      "id": "canal.be.mad",
+      "name": "Canal Be Mad",
+      "url": "https://www.gatotv.com/canal/be_mad",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/be_mad.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/be_mad.png"
+      }
+    },
+    {
+      "id": "canal.bein.sport.en.espa.ol",
+      "name": "Canal beIN Sport en Español",
+      "url": "https://www.gatotv.com/canal/bein_sport_en_espanol",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/being_sports_en_espanol.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/being_sports_en_espanol.png"
+      }
+    },
+    {
+      "id": "canal.bet.jams",
+      "name": "Canal BET Jams",
+      "url": "https://www.gatotv.com/canal/bet_jams",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/bet_jams.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/bet_jams.png"
+      }
+    },
+    {
+      "id": "canal.bitme",
+      "name": "Canal BitMe",
+      "url": "https://www.gatotv.com/canal/bitme",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/bitme.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/bitme.png"
+      }
+    },
+    {
+      "id": "canal.bloomberg",
+      "name": "Canal Bloomberg",
+      "url": "https://www.gatotv.com/canal/bloomberg",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/bloomberg.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/bloomberg.png"
+      }
+    },
+    {
+      "id": "canal.cablenoticias",
+      "name": "Canal Cablenoticias",
+      "url": "https://www.gatotv.com/canal/cablenoticias",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cablenoticias.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cablenoticias.png"
+      }
+    },
+    {
+      "id": "canal.calle.13",
+      "name": "Canal Calle 13",
+      "url": "https://www.gatotv.com/canal/calle_13",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/calle_13.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/calle_13.png"
+      }
+    },
+    {
+      "id": "canal.capital.colombia",
+      "name": "Canal Capital (Colombia)",
+      "url": "https://www.gatotv.com/canal/capital_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/capital_colombia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/capital_colombia.png"
+      }
+    },
+    {
+      "id": "canal.caracol.colombia",
+      "name": "Canal Caracol (Colombia)",
+      "url": "https://www.gatotv.com/canal/caracol_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/caracol_colombia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/caracol_colombia.png"
+      }
+    },
+    {
+      "id": "canal.caracol.internacional",
+      "name": "Canal Caracol Internacional",
+      "url": "https://www.gatotv.com/canal/caracol_internacional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/caracol_colombia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/caracol_colombia.png"
+      }
+    },
+    {
+      "id": "canal.cartoon.network.atl.ntico.norte",
+      "name": "Canal Cartoon Network (Atlántico Norte)",
+      "url": "https://www.gatotv.com/canal/cartoon_network_atlantico_norte",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.cartoon.network.atl.ntico.sur",
+      "name": "Canal Cartoon Network (Atlántico Sur)",
+      "url": "https://www.gatotv.com/canal/cartoon_network_atlantico_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.cartoon.network.m.xico",
+      "name": "Canal Cartoon Network (México)",
+      "url": "https://www.gatotv.com/canal/cartoon_network_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.cartoon.network.pac.fico",
+      "name": "Canal Cartoon Network (Pacífico)",
+      "url": "https://www.gatotv.com/canal/cartoon_network_pacifico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.cartoonito.m.xico",
+      "name": "Canal Cartoonito (México)",
+      "url": "https://www.gatotv.com/canal/cartoonito_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito.png"
+      }
+    },
+    {
+      "id": "canal.cartoonito.panregional",
+      "name": "Canal Cartoonito (Panregional)",
+      "url": "https://www.gatotv.com/canal/cartoonito_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito.png"
+      }
+    },
+    {
+      "id": "canal.cartoonito.sur",
+      "name": "Canal Cartoonito (Sur)",
+      "url": "https://www.gatotv.com/canal/cartoonito_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito.png"
+      }
+    },
+    {
+      "id": "canal.castilla.la.mancha.media",
+      "name": "Canal Castilla-La Mancha Media",
+      "url": "https://www.gatotv.com/canal/castilla-la_mancha",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/castilla_la_mancha_media.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/castilla_la_mancha_media.png"
+      }
+    },
+    {
+      "id": "canal.cdn.deportes",
+      "name": "Canal CDN Deportes",
+      "url": "https://www.gatotv.com/canal/cdn_deportes",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cdn_deportes.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cdn_deportes.png"
+      }
+    },
+    {
+      "id": "canal.chilevisi.n.chv",
+      "name": "Canal Chilevisión (CHV)",
+      "url": "https://www.gatotv.com/canal/chilevision",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/chilevision.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/chilevision.png"
+      }
+    },
+    {
+      "id": "canal.cine.estelar",
+      "name": "Canal Cine Estelar",
+      "url": "https://www.gatotv.com/canal/cine_estelar",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cine_estelar.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cine_estelar.png"
+      }
+    },
+    {
+      "id": "canal.cine.mexicano",
+      "name": "Canal Cine Mexicano",
+      "url": "https://www.gatotv.com/canal/cine_mexicano",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cine_mexicano.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cine_mexicano.png"
+      }
+    },
+    {
+      "id": "canal.cine.nostalgia",
+      "name": "Canal Cine Nostalgia",
+      "url": "https://www.gatotv.com/canal/cine_nostalgia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cine_nostalgia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cine_nostalgia.png"
+      }
+    },
+    {
+      "id": "canal.cine.sony",
+      "name": "Canal Cine Sony",
+      "url": "https://www.gatotv.com/canal/cine_sony",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cine_sony.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cine_sony.png"
+      }
+    },
+    {
+      "id": "canal.cinecanal.m.xico",
+      "name": "Canal Cinecanal (México)",
+      "url": "https://www.gatotv.com/canal/cinecanal_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinecanal.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinecanal.png"
+      }
+    },
+    {
+      "id": "canal.cinecanal.pac.fico",
+      "name": "Canal Cinecanal (Pacífico)",
+      "url": "https://www.gatotv.com/canal/cinecanal_pacifico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinecanal.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinecanal.png"
+      }
+    },
+    {
+      "id": "canal.cinecanal.sur",
+      "name": "Canal Cinecanal (Sur)",
+      "url": "https://www.gatotv.com/canal/cinecanal_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinecanal.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinecanal.png"
+      }
+    },
+    {
+      "id": "canal.cineclick",
+      "name": "Canal CineClick",
+      "url": "https://www.gatotv.com/canal/cineclick",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cineclick.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cineclick.png"
+      }
+    },
+    {
+      "id": "canal.cinelatino",
+      "name": "Canal Cinelatino",
+      "url": "https://www.gatotv.com/canal/cinelatino",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinelatino.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinelatino.png"
+      }
+    },
+    {
+      "id": "canal.cinelatino.u.s.a",
+      "name": "Canal Cinelatino U.S.A.",
+      "url": "https://www.gatotv.com/canal/cinelatino_u_s_a",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinelatino.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinelatino.png"
+      }
+    },
+    {
+      "id": "canal.cinema",
+      "name": "Canal Cinema",
+      "url": "https://www.gatotv.com/canal/cinema",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinema.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinema.png"
+      }
+    },
+    {
+      "id": "canal.cinema.2",
+      "name": "Canal Cinema +",
+      "url": "https://www.gatotv.com/canal/cinema_mas",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinema_mas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinema_mas.png"
+      }
+    },
+    {
+      "id": "canal.cinema.platino",
+      "name": "Canal Cinema Platino",
+      "url": "https://www.gatotv.com/canal/cinema_platino",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinema_platino.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinema_platino.png"
+      }
+    },
+    {
+      "id": "canal.cinemax.chile",
+      "name": "Canal Cinemax (Chile)",
+      "url": "https://www.gatotv.com/canal/cinemax_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinemax_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinemax_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.cinemax.m.xico",
+      "name": "Canal Cinemax (México)",
+      "url": "https://www.gatotv.com/canal/cinemax_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinemax_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinemax_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.cinemax.panregional",
+      "name": "Canal Cinemax (Panregional)",
+      "url": "https://www.gatotv.com/canal/cinemax_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinemax_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinemax_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.city.tv",
+      "name": "Canal City TV",
+      "url": "https://www.gatotv.com/canal/city_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/city_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/city_tv.png"
+      }
+    },
+    {
+      "id": "canal.clan.tve",
+      "name": "Canal Clan TVE",
+      "url": "https://www.gatotv.com/canal/clan_tve",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/clan_tve.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/clan_tve.png"
+      }
+    },
+    {
+      "id": "canal.claro.tv",
+      "name": "Canal Claro TV",
+      "url": "https://www.gatotv.com/canal/claro_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/claro_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/claro_tv.png"
+      }
+    },
+    {
+      "id": "canal.clic",
+      "name": "Canal Clic",
+      "url": "https://www.gatotv.com/canal/clic",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/clic.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/clic.png"
+      }
+    },
+    {
+      "id": "canal.cnn.chile",
+      "name": "Canal CNN Chile",
+      "url": "https://www.gatotv.com/canal/cnn_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cnn_chile.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cnn_chile.png"
+      }
+    },
+    {
+      "id": "canal.cnn.en.espa.ol",
+      "name": "Canal CNN en Español",
+      "url": "https://www.gatotv.com/canal/cnn_en_espanol",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cnn_en_espanol.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cnn_en_espanol.png"
+      }
+    },
+    {
+      "id": "canal.cnn.internacional",
+      "name": "Canal CNN Internacional",
+      "url": "https://www.gatotv.com/canal/cnn_internacional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cnn_internacional.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cnn_internacional.png"
+      }
+    },
+    {
+      "id": "canal.cocina",
+      "name": "Canal Cocina",
+      "url": "https://www.gatotv.com/canal/canal_cocina",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/canal_cocina.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/canal_cocina.png"
+      }
+    },
+    {
+      "id": "canal.comedy.central.centro",
+      "name": "Canal Comedy Central (Centro)",
+      "url": "https://www.gatotv.com/canal/comedy_central_centro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.comedy.central.espa.a",
+      "name": "Canal Comedy Central (España)",
+      "url": "https://www.gatotv.com/canal/comedy_central_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_espana.png"
+      }
+    },
+    {
+      "id": "canal.comedy.central.m.xico",
+      "name": "Canal Comedy Central (México)",
+      "url": "https://www.gatotv.com/canal/comedy_central_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/comedy_central_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.concert.channel",
+      "name": "Canal Concert Channel",
+      "url": "https://www.gatotv.com/canal/concert_channel",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/concert_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/concert_channel.png"
+      }
+    },
+    {
+      "id": "canal.congreso.colombia",
+      "name": "Canal Congreso (Colombia)",
+      "url": "https://www.gatotv.com/canal/congreso_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/congreso_colombia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/congreso_colombia.png"
+      }
+    },
+    {
+      "id": "canal.cosmopolitan.espa.a",
+      "name": "Canal Cosmopolitan (España)",
+      "url": "https://www.gatotv.com/canal/cosmopolitan_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cosmopolitan_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cosmopolitan_espana.png"
+      }
+    },
+    {
+      "id": "canal.de.las.estrellas.1.hora.m.xico.xew",
+      "name": "Canal de las Estrellas -1 Hora - México (XEW)",
+      "url": "https://www.gatotv.com/canal/de_las_estrellas_-1h_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas.png"
+      }
+    },
+    {
+      "id": "canal.de.las.estrellas.2.horas.m.xico.xew",
+      "name": "Canal de las Estrellas -2 Horas - México (XEW)",
+      "url": "https://www.gatotv.com/canal/de_las_estrellas_-2h_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas.png"
+      }
+    },
+    {
+      "id": "canal.de.pel.cula",
+      "name": "Canal De Película",
+      "url": "https://www.gatotv.com/canal/de_pelicula",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/de_pelicula.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/de_pelicula.png"
+      }
+    },
+    {
+      "id": "canal.de.pel.cula.cl.sico",
+      "name": "Canal De Película Clásico",
+      "url": "https://www.gatotv.com/canal/de_pelicula_clasico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/de_pelicula_clasico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/de_pelicula_clasico.png"
+      }
+    },
+    {
+      "id": "canal.deutsche.welle",
+      "name": "Canal Deutsche Welle",
+      "url": "https://www.gatotv.com/canal/deutsche_welle",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/deutsche_welle.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/deutsche_welle.png"
+      }
+    },
+    {
+      "id": "canal.dhe",
+      "name": "Canal DHE",
+      "url": "https://www.gatotv.com/canal/dhe",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/dhe.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/dhe.png"
+      }
+    },
+    {
+      "id": "canal.discovery.channel.chile",
+      "name": "Canal Discovery Channel (Chile)",
+      "url": "https://www.gatotv.com/canal/discovery_channel_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel.png"
+      }
+    },
+    {
+      "id": "canal.discovery.channel.espa.a",
+      "name": "Canal Discovery Channel (España)",
+      "url": "https://www.gatotv.com/canal/discovery_channel_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel.png"
+      }
+    },
+    {
+      "id": "canal.discovery.channel.m.xico",
+      "name": "Canal Discovery Channel (México)",
+      "url": "https://www.gatotv.com/canal/discovery_channel_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel.png"
+      }
+    },
+    {
+      "id": "canal.discovery.en.espa.ol",
+      "name": "Canal Discovery en Español",
+      "url": "https://www.gatotv.com/canal/discovery_en_espanol",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_channel.png"
+      }
+    },
+    {
+      "id": "canal.discovery.familia",
+      "name": "Canal Discovery Familia",
+      "url": "https://www.gatotv.com/canal/discovery_familia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_familia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_familia.png"
+      }
+    },
+    {
+      "id": "canal.discovery.home.health.colombia",
+      "name": "Canal Discovery Home & Health (Colombia)",
+      "url": "https://www.gatotv.com/canal/discovery_home_and_health_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_home_and_health_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_home_and_health_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.discovery.home.health.m.xico",
+      "name": "Canal Discovery Home & Health (México)",
+      "url": "https://www.gatotv.com/canal/discovery_home_and_health_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_home_and_health_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_home_and_health_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.discovery.kids.chile",
+      "name": "Canal Discovery Kids (Chile)",
+      "url": "https://www.gatotv.com/canal/discovery_kids_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_kids.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_kids.png"
+      }
+    },
+    {
+      "id": "canal.discovery.kids.latinoam.rica",
+      "name": "Canal Discovery Kids (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/discovery_kids_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_kids.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_kids.png"
+      }
+    },
+    {
+      "id": "canal.discovery.kids.m.xico",
+      "name": "Canal Discovery Kids (México)",
+      "url": "https://www.gatotv.com/canal/discovery_kids_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_kids.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_kids.png"
+      }
+    },
+    {
+      "id": "canal.discovery.science.latinoam.rica",
+      "name": "Canal Discovery Science (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/discovery_science_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_science.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_science.png"
+      }
+    },
+    {
+      "id": "canal.discovery.theater.latinoam.rica",
+      "name": "Canal Discovery Theater (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/discovery_theater_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_theater.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_theater.png"
+      }
+    },
+    {
+      "id": "canal.discovery.turbo.latinoam.rica",
+      "name": "Canal Discovery Turbo (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/discovery_turbo_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_turbo.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_turbo.png"
+      }
+    },
+    {
+      "id": "canal.discovery.world.latinoam.rica",
+      "name": "Canal Discovery World Latinoamérica",
+      "url": "https://www.gatotv.com/canal/discovery_world_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_world.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/discovery_world.png"
+      }
+    },
+    {
+      "id": "canal.disney.channel.centro",
+      "name": "Canal Disney Channel (Centro)",
+      "url": "https://www.gatotv.com/canal/disney_channel_centro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel.png"
+      }
+    },
+    {
+      "id": "canal.disney.channel.m.xico",
+      "name": "Canal Disney Channel (México)",
+      "url": "https://www.gatotv.com/canal/disney_channel_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel.png"
+      }
+    },
+    {
+      "id": "canal.disney.channel.sur",
+      "name": "Canal Disney Channel (Sur)",
+      "url": "https://www.gatotv.com/canal/disney_channel_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_channel.png"
+      }
+    },
+    {
+      "id": "canal.disney.junior.espa.a",
+      "name": "Canal Disney Junior (España)",
+      "url": "https://www.gatotv.com/canal/disney_junior_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_junior.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_junior.png"
+      }
+    },
+    {
+      "id": "canal.disney.junior.norte",
+      "name": "Canal Disney Junior (Norte)",
+      "url": "https://www.gatotv.com/canal/disney_junior_norte",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_junior.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_junior.png"
+      }
+    },
+    {
+      "id": "canal.disney.junior.sur",
+      "name": "Canal Disney Junior (Sur)",
+      "url": "https://www.gatotv.com/canal/disney_junior_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_junior.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/disney_junior.png"
+      }
+    },
+    {
+      "id": "canal.distrito.comedia",
+      "name": "Canal Distrito Comedia",
+      "url": "https://www.gatotv.com/canal/distrito_comedia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/distrito_comedia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/distrito_comedia.png"
+      }
+    },
+    {
+      "id": "canal.divinity",
+      "name": "Canal Divinity",
+      "url": "https://www.gatotv.com/canal/divinity",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/divinity.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/divinity.png"
+      }
+    },
+    {
+      "id": "canal.dreamworks.channel.latinoam.rica",
+      "name": "Canal DreamWorks Channel (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/dreamworks_channel_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/dreamworks_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/dreamworks_channel.png"
+      }
+    },
+    {
+      "id": "canal.dw.latinoam.rica",
+      "name": "Canal DW (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/dw_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/deutsche_welle.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/deutsche_welle.png"
+      }
+    },
+    {
+      "id": "canal.e.entertainment.television.chile",
+      "name": "Canal E! Entertainment Television (Chile)",
+      "url": "https://www.gatotv.com/canal/e_entertainment_television_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/e_.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/e_.png"
+      }
+    },
+    {
+      "id": "canal.e.entertainment.television.panregional",
+      "name": "Canal E! Entertainment Television (Panregional)",
+      "url": "https://www.gatotv.com/canal/e_entertainment_television_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/e_.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/e_.png"
+      }
+    },
+    {
+      "id": "canal.ecuador.tv",
+      "name": "Canal Ecuador TV",
+      "url": "https://www.gatotv.com/canal/ecuador_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ecuador_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ecuador_tv.png"
+      }
+    },
+    {
+      "id": "canal.ecuavisa.ecuador",
+      "name": "Canal Ecuavisa (Ecuador)",
+      "url": "https://www.gatotv.com/canal/ecuavisa_ecuador",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ecuavisa.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ecuavisa.png"
+      }
+    },
+    {
+      "id": "canal.ecuavisa.internacional",
+      "name": "Canal Ecuavisa Internacional",
+      "url": "https://www.gatotv.com/canal/ecuavisa_internacional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ecuavisa.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ecuavisa.png"
+      }
+    },
+    {
+      "id": "canal.efekto.tv.efekto.noticias",
+      "name": "Canal Efekto TV (Efekto Noticias)",
+      "url": "https://www.gatotv.com/canal/efekto_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/efekto_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/efekto_tv.png"
+      }
+    },
+    {
+      "id": "canal.el.financiero.tv",
+      "name": "Canal El Financiero TV",
+      "url": "https://www.gatotv.com/canal/el_financiero_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/el_financiero_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/el_financiero_tv.png"
+      }
+    },
+    {
+      "id": "canal.elgourmet",
+      "name": "Canal Elgourmet",
+      "url": "https://www.gatotv.com/canal/elgourmet",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/elgourmet.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/elgourmet.png"
+      }
+    },
+    {
+      "id": "canal.energy",
+      "name": "Canal Energy",
+      "url": "https://www.gatotv.com/canal/energy",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/energy.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/energy.png"
+      }
+    },
+    {
+      "id": "canal.enlace.tbn",
+      "name": "Canal Enlace (TBN)",
+      "url": "https://www.gatotv.com/canal/enlace",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/enlace.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/enlace.png"
+      }
+    },
+    {
+      "id": "canal.esne.tv",
+      "name": "Canal ESNE TV",
+      "url": "https://www.gatotv.com/canal/esne_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/esne_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/esne_tv.png"
+      }
+    },
+    {
+      "id": "canal.espn.chile",
+      "name": "Canal ESPN (Chile)",
+      "url": "https://www.gatotv.com/canal/espn_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.colombia",
+      "name": "Canal ESPN (Colombia)",
+      "url": "https://www.gatotv.com/canal/espn_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.m.xico",
+      "name": "Canal ESPN (México)",
+      "url": "https://www.gatotv.com/canal/espn_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.norte",
+      "name": "Canal ESPN (Norte)",
+      "url": "https://www.gatotv.com/canal/espn_norte",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.sur",
+      "name": "Canal ESPN (Sur)",
+      "url": "https://www.gatotv.com/canal/espn_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.2.colombia",
+      "name": "Canal ESPN 2 (Colombia)",
+      "url": "https://www.gatotv.com/canal/espn_2_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.2.norte",
+      "name": "Canal ESPN 2 (Norte)",
+      "url": "https://www.gatotv.com/canal/espn_2_norte",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.2.sur",
+      "name": "Canal ESPN 2 (Sur)",
+      "url": "https://www.gatotv.com/canal/espn_2_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.2.venezuela",
+      "name": "Canal ESPN 2 (Venezuela)",
+      "url": "https://www.gatotv.com/canal/espn_2_venezuela",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.2.m.xico",
+      "name": "Canal ESPN 2 México",
+      "url": "https://www.gatotv.com/canal/espn_2_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_2_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.3.norte",
+      "name": "Canal ESPN 3 (Norte)",
+      "url": "https://www.gatotv.com/canal/espn_3_norte",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_3_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_3_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.3.sur",
+      "name": "Canal ESPN 3 (Sur)",
+      "url": "https://www.gatotv.com/canal/espn_3_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_3_norte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_3_norte.png"
+      }
+    },
+    {
+      "id": "canal.espn.4.centroam.rica.y.caribe",
+      "name": "Canal ESPN 4 (Centroamérica y Caribe)",
+      "url": "https://www.gatotv.com/canal/espn_4_centroamerica_y_caribe",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_4.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_4.png"
+      }
+    },
+    {
+      "id": "canal.espn.4.m.xico",
+      "name": "Canal ESPN 4 (México)",
+      "url": "https://www.gatotv.com/canal/espn_4_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_4.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_4.png"
+      }
+    },
+    {
+      "id": "canal.espn.4.norte",
+      "name": "Canal ESPN 4 (Norte)",
+      "url": "https://www.gatotv.com/canal/espn_4_norte",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_4.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_4.png"
+      }
+    },
+    {
+      "id": "canal.espn.4.sur",
+      "name": "Canal ESPN 4 (Sur)",
+      "url": "https://www.gatotv.com/canal/espn_4_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_4.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_4.png"
+      }
+    },
+    {
+      "id": "canal.espn.5.centroam.rica.y.rep.blica.dominicana",
+      "name": "Canal ESPN 5 (Centroamérica y República Dominicana)",
+      "url": "https://www.gatotv.com/canal/espn_5_centroamerica_y_republica_dominicana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_5.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_5.png"
+      }
+    },
+    {
+      "id": "canal.espn.5.m.xico",
+      "name": "Canal ESPN 5 (México)",
+      "url": "https://www.gatotv.com/canal/espn_5_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_5.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_5.png"
+      }
+    },
+    {
+      "id": "canal.espn.5.sudam.rica",
+      "name": "Canal ESPN 5 (Sudamérica)",
+      "url": "https://www.gatotv.com/canal/espn_5_sudamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_5.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_5.png"
+      }
+    },
+    {
+      "id": "canal.espn.6.centroam.rica.y.rep.blica.dominicana",
+      "name": "Canal ESPN 6 (Centroamérica y República Dominicana)",
+      "url": "https://www.gatotv.com/canal/espn_6_centroamerica_y_republica_dominicana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_6.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_6.png"
+      }
+    },
+    {
+      "id": "canal.espn.6.m.xico",
+      "name": "Canal ESPN 6 (México)",
+      "url": "https://www.gatotv.com/canal/espn_6_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_6.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_6.png"
+      }
+    },
+    {
+      "id": "canal.espn.6.sudam.rica",
+      "name": "Canal ESPN 6 (Sudamérica)",
+      "url": "https://www.gatotv.com/canal/espn_6_sudamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_6.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_6.png"
+      }
+    },
+    {
+      "id": "canal.espn.7.sudam.rica",
+      "name": "Canal ESPN 7 (Sudamérica)",
+      "url": "https://www.gatotv.com/canal/espn_7_sudamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_7.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_7.png"
+      }
+    },
+    {
+      "id": "canal.espn.deportes",
+      "name": "Canal ESPN Deportes",
+      "url": "https://www.gatotv.com/canal/espn_deportes",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_deportes.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_deportes.png"
+      }
+    },
+    {
+      "id": "canal.espn.premium.chile",
+      "name": "Canal ESPN Premium (Chile)",
+      "url": "https://www.gatotv.com/canal/espn_premium_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_premium.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_premium.png"
+      }
+    },
+    {
+      "id": "canal.estrella.tv",
+      "name": "Canal Estrella TV",
+      "url": "https://www.gatotv.com/canal/estrella_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/estrella_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/estrella_tv.png"
+      }
+    },
+    {
+      "id": "canal.etb.1",
+      "name": "Canal ETB 1",
+      "url": "https://www.gatotv.com/canal/etb_1",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/etb_1.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/etb_1.png"
+      }
+    },
+    {
+      "id": "canal.etb.2",
+      "name": "Canal ETB 2",
+      "url": "https://www.gatotv.com/canal/etb_2",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/etb_2.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/etb_2.png"
+      }
+    },
+    {
+      "id": "canal.eurochannel",
+      "name": "Canal Eurochannel",
+      "url": "https://www.gatotv.com/canal/eurochannel",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/eurochannel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/eurochannel.png"
+      }
+    },
+    {
+      "id": "canal.euronews",
+      "name": "Canal Euronews",
+      "url": "https://www.gatotv.com/canal/euronews",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/euronews.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/euronews.png"
+      }
+    },
+    {
+      "id": "canal.europa.europa",
+      "name": "Canal Europa Europa",
+      "url": "https://www.gatotv.com/canal/europa_europa",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/europa_europa.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/europa_europa.png"
+      }
+    },
+    {
+      "id": "canal.eurosport.1.espa.a",
+      "name": "Canal Eurosport 1 (España)",
+      "url": "https://www.gatotv.com/canal/eurosport_1_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/eurosport_1.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/eurosport_1.png"
+      }
+    },
+    {
+      "id": "canal.eurosport.2.espa.a",
+      "name": "Canal Eurosport 2 (España)",
+      "url": "https://www.gatotv.com/canal/eurosport_2_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/eurosport_2.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/eurosport_2.png"
+      }
+    },
+    {
+      "id": "canal.ewtn.en.espa.ol",
+      "name": "Canal EWTN en Español",
+      "url": "https://www.gatotv.com/canal/ewtn_en_espanol",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ewtn_en_espanol.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ewtn_en_espanol.png"
+      }
+    },
+    {
+      "id": "canal.exa.tv",
+      "name": "Canal Exa TV",
+      "url": "https://www.gatotv.com/canal/exa_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/exa_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/exa_tv.png"
+      }
+    },
+    {
+      "id": "canal.excelsior.tv",
+      "name": "Canal Excelsior TV",
+      "url": "https://www.gatotv.com/canal/excelsior_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/excelsior_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/excelsior_tv.png"
+      }
+    },
+    {
+      "id": "canal.film.arts",
+      "name": "Canal Film & Arts",
+      "url": "https://www.gatotv.com/canal/film_and_arts",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/film_and_arts.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/film_and_arts.png"
+      }
+    },
+    {
+      "id": "canal.foro.tv",
+      "name": "Canal Foro TV",
+      "url": "https://www.gatotv.com/canal/foro_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/foro_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/foro_tv.png"
+      }
+    },
+    {
+      "id": "canal.fox.costa.rica",
+      "name": "Canal Fox (Costa Rica)",
+      "url": "https://www.gatotv.com/canal/fox_costa_rica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png"
+      }
+    },
+    {
+      "id": "canal.fox.el.salvador",
+      "name": "Canal Fox (El Salvador)",
+      "url": "https://www.gatotv.com/canal/fox_el_salvador",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png"
+      }
+    },
+    {
+      "id": "canal.fox.guatemala",
+      "name": "Canal Fox (Guatemala)",
+      "url": "https://www.gatotv.com/canal/fox_guatemala",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png"
+      }
+    },
+    {
+      "id": "canal.fox.honduras",
+      "name": "Canal Fox (Honduras)",
+      "url": "https://www.gatotv.com/canal/fox_honduras",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png"
+      }
+    },
+    {
+      "id": "canal.fox.m.xico",
+      "name": "Canal Fox (México)",
+      "url": "https://www.gatotv.com/canal/fox_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png"
+      }
+    },
+    {
+      "id": "canal.fox.nicaragua",
+      "name": "Canal Fox (Nicaragua)",
+      "url": "https://www.gatotv.com/canal/fox_nicaragua",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox.png"
+      }
+    },
+    {
+      "id": "canal.fox.deportes",
+      "name": "Canal Fox Deportes",
+      "url": "https://www.gatotv.com/canal/fox_deportes",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_deportes.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_deportes.png"
+      }
+    },
+    {
+      "id": "canal.fox.news",
+      "name": "Canal Fox News",
+      "url": "https://www.gatotv.com/canal/fox_news",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_news.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_news.png"
+      }
+    },
+    {
+      "id": "canal.fox.sports.cono.sur",
+      "name": "Canal Fox Sports (Cono Sur)",
+      "url": "https://www.gatotv.com/canal/fox_sports_cono_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_sports.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_sports.png"
+      }
+    },
+    {
+      "id": "canal.fox.costa.rica.2",
+      "name": "Canal FOX+ (Costa Rica)",
+      "url": "https://www.gatotv.com/canal/fox_plus_costa_rica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_plus.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_plus.png"
+      }
+    },
+    {
+      "id": "canal.fox.guatemala.2",
+      "name": "Canal FOX+ (Guatemala)",
+      "url": "https://www.gatotv.com/canal/fox_plus_guatemala",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_plus.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_plus.png"
+      }
+    },
+    {
+      "id": "canal.fox.honduras.2",
+      "name": "Canal FOX+ (Honduras)",
+      "url": "https://www.gatotv.com/canal/fox_plus_honduras",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_plus.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fox_plus.png"
+      }
+    },
+    {
+      "id": "canal.frecuencia.latina",
+      "name": "Canal Frecuencia Latina",
+      "url": "https://www.gatotv.com/canal/frecuencia_latina",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/frecuencia_latina.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/frecuencia_latina.png"
+      }
+    },
+    {
+      "id": "canal.futv",
+      "name": "Canal FUTV",
+      "url": "https://www.gatotv.com/canal/futv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fut_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fut_tv.png"
+      }
+    },
+    {
+      "id": "canal.fx.centro",
+      "name": "Canal FX (Centro)",
+      "url": "https://www.gatotv.com/canal/fx_centro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fx.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fx.png"
+      }
+    },
+    {
+      "id": "canal.fx.chile",
+      "name": "Canal FX (Chile)",
+      "url": "https://www.gatotv.com/canal/fx_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fx.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fx.png"
+      }
+    },
+    {
+      "id": "canal.fx.m.xico",
+      "name": "Canal FX (México)",
+      "url": "https://www.gatotv.com/canal/fx_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/fx.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/fx.png"
+      }
+    },
+    {
+      "id": "canal.galicia.tv",
+      "name": "Canal Galicia TV",
+      "url": "https://www.gatotv.com/canal/galicia_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/galicia_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/galicia_tv.png"
+      }
+    },
+    {
+      "id": "canal.gamavisi.n",
+      "name": "Canal Gamavisión",
+      "url": "https://www.gatotv.com/canal/gamavision",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/gamavision.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/gamavision.png"
+      }
+    },
+    {
+      "id": "canal.gol.play.espa.a",
+      "name": "Canal GOL PLAY (España)",
+      "url": "https://www.gatotv.com/canal/gol_play_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/gol_play_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/gol_play_espana.png"
+      }
+    },
+    {
+      "id": "canal.golden.m.xico",
+      "name": "Canal Golden (México)",
+      "url": "https://www.gatotv.com/canal/golden_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/golden.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/golden.png"
+      }
+    },
+    {
+      "id": "canal.golden.panregional",
+      "name": "Canal Golden (Panregional)",
+      "url": "https://www.gatotv.com/canal/golden_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/golden.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/golden.png"
+      }
+    },
+    {
+      "id": "canal.golden.edge",
+      "name": "Canal Golden Edge",
+      "url": "https://www.gatotv.com/canal/golden_edge",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_edge.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_edge.png"
+      }
+    },
+    {
+      "id": "canal.golden.multiplex",
+      "name": "Canal Golden Multiplex",
+      "url": "https://www.gatotv.com/canal/golden_mpx",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/golden.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/golden.png"
+      }
+    },
+    {
+      "id": "canal.golden.plus",
+      "name": "Canal Golden Plus",
+      "url": "https://www.gatotv.com/canal/golden_plus",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_plus.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_plus.png"
+      }
+    },
+    {
+      "id": "canal.golden.premier",
+      "name": "Canal Golden Premier",
+      "url": "https://www.gatotv.com/canal/golden_premier",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_premier.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_premier.png"
+      }
+    },
+    {
+      "id": "canal.golden.premier.2",
+      "name": "Canal Golden Premier 2",
+      "url": "https://www.gatotv.com/canal/golden_premier_2",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_premier.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_premier.png"
+      }
+    },
+    {
+      "id": "canal.golf.channel.latinoam.rica",
+      "name": "Canal Golf Channel (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/golf_channel_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/golf_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/golf_channel.png"
+      }
+    },
+    {
+      "id": "canal.hbo.chile",
+      "name": "Canal HBO (Chile)",
+      "url": "https://www.gatotv.com/canal/hbo_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.hbo.latinoam.rica",
+      "name": "Canal HBO (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/hbo_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.hbo.2.latinoam.rica",
+      "name": "Canal HBO 2 Latinoamérica",
+      "url": "https://www.gatotv.com/canal/hbo_2_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_2_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_2_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.hbo.family.latinoam.rica",
+      "name": "Canal HBO Family Latinoamérica",
+      "url": "https://www.gatotv.com/canal/hbo_family_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_family.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_family.png"
+      }
+    },
+    {
+      "id": "canal.hbo.latino.este",
+      "name": "Canal HBO Latino Este",
+      "url": "https://www.gatotv.com/canal/hbo_latino_este",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.hbo.mundi",
+      "name": "Canal HBO Mundi",
+      "url": "https://www.gatotv.com/canal/hbo_mundi",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_mundi.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_mundi.png"
+      }
+    },
+    {
+      "id": "canal.hbo.plus",
+      "name": "Canal HBO Plus",
+      "url": "https://www.gatotv.com/canal/hbo_plus",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_plus.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_plus.png"
+      }
+    },
+    {
+      "id": "canal.hbo.pop",
+      "name": "Canal HBO Pop",
+      "url": "https://www.gatotv.com/canal/hbo_pop",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_pop.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_pop.png"
+      }
+    },
+    {
+      "id": "canal.hbo.signature.latinoam.rica",
+      "name": "Canal HBO Signature Latinoamérica",
+      "url": "https://www.gatotv.com/canal/hbo_signature_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_signature.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_signature.png"
+      }
+    },
+    {
+      "id": "canal.hbo.xtreme",
+      "name": "Canal HBO Xtreme",
+      "url": "https://www.gatotv.com/canal/hbo_xtreme",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_xtreme.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hbo_xtreme.png"
+      }
+    },
+    {
+      "id": "canal.historia.espa.a",
+      "name": "Canal Historia (España)",
+      "url": "https://www.gatotv.com/canal/historia_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/historia_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/historia_espana.png"
+      }
+    },
+    {
+      "id": "canal.history.chile",
+      "name": "Canal History (Chile)",
+      "url": "https://www.gatotv.com/canal/history_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/history_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/history_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.history.m.xico",
+      "name": "Canal History (México)",
+      "url": "https://www.gatotv.com/canal/history_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/history_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/history_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.history.panregional",
+      "name": "Canal History (Panregional)",
+      "url": "https://www.gatotv.com/canal/history_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/history_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/history_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.history.2.m.xico",
+      "name": "Canal History 2 (México)",
+      "url": "https://www.gatotv.com/canal/history_2_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/history_2.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/history_2.png"
+      }
+    },
+    {
+      "id": "canal.history.2.panregional",
+      "name": "Canal History 2 (Panregional)",
+      "url": "https://www.gatotv.com/canal/history_2_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/history_2.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/history_2.png"
+      }
+    },
+    {
+      "id": "canal.history.en.espa.ol",
+      "name": "Canal History en Español",
+      "url": "https://www.gatotv.com/canal/history_en_espanol",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/history_en_espanol.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/history_en_espanol.png"
+      }
+    },
+    {
+      "id": "canal.hitn",
+      "name": "Canal HITN",
+      "url": "https://www.gatotv.com/canal/hitn",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hitn.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hitn.png"
+      }
+    },
+    {
+      "id": "canal.hln",
+      "name": "Canal HLN",
+      "url": "https://www.gatotv.com/canal/hln",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hln.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hln.png"
+      }
+    },
+    {
+      "id": "canal.hollywood.espa.a",
+      "name": "Canal Hollywood (España)",
+      "url": "https://www.gatotv.com/canal/hollywood_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/hollywood_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/hollywood_espana.png"
+      }
+    },
+    {
+      "id": "canal.htv",
+      "name": "Canal HTV",
+      "url": "https://www.gatotv.com/canal/htv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/htv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/htv.png"
+      }
+    },
+    {
+      "id": "canal.iberalia.tv",
+      "name": "Canal Iberalia TV",
+      "url": "https://www.gatotv.com/canal/iberalia_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/iberalia_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/iberalia_tv.png"
+      }
+    },
+    {
+      "id": "canal.ingenio.tv.m.xico",
+      "name": "Canal Ingenio TV (México)",
+      "url": "https://www.gatotv.com/canal/ingenio_tv_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ingenio_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ingenio_tv.png"
+      }
+    },
+    {
+      "id": "canal.institucional.colombia",
+      "name": "Canal Institucional (Colombia)",
+      "url": "https://www.gatotv.com/canal/institucional_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/institucional_colombia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/institucional_colombia.png"
+      }
+    },
+    {
+      "id": "canal.inti.network",
+      "name": "Canal Inti Network",
+      "url": "https://www.gatotv.com/canal/inti_network",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/inti_network.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/inti_network.png"
+      }
+    },
+    {
+      "id": "canal.investigation.discovery.m.xico",
+      "name": "Canal Investigation Discovery (México)",
+      "url": "https://www.gatotv.com/canal/investigation_discovery_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/investigation_discovery_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/investigation_discovery_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.investigation.discovery.panregional",
+      "name": "Canal Investigation Discovery (Panregional)",
+      "url": "https://www.gatotv.com/canal/investigation_discovery_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/investigation_discovery_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/investigation_discovery_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.la.red.chile",
+      "name": "Canal La Red (Chile)",
+      "url": "https://www.gatotv.com/canal/la_red_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/la_red_chile.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/la_red_chile.png"
+      }
+    },
+    {
+      "id": "canal.la.red.tv.guatemala",
+      "name": "Canal La Red TV (Guatemala)",
+      "url": "https://www.gatotv.com/canal/la_red_tv_guatemala",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/la_red_tv_guatemala.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/la_red_tv_guatemala.png"
+      }
+    },
+    {
+      "id": "canal.la.tele.paraguay",
+      "name": "Canal La Tele (Paraguay)",
+      "url": "https://www.gatotv.com/canal/la_tele_paraguay",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/la_tele_paraguay.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/la_tele_paraguay.png"
+      }
+    },
+    {
+      "id": "canal.laotra",
+      "name": "Canal laOtra",
+      "url": "https://www.gatotv.com/canal/laotra",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/laotra.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/laotra.png"
+      }
+    },
+    {
+      "id": "canal.las.estrellas.latinoam.rica",
+      "name": "Canal Las Estrellas Latinoamérica",
+      "url": "https://www.gatotv.com/canal/las_estrellas_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas.png"
+      }
+    },
+    {
+      "id": "canal.lifetime.m.xico",
+      "name": "Canal Lifetime (México)",
+      "url": "https://www.gatotv.com/canal/lifetime_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/lifetime_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/lifetime_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.lifetime.panregional",
+      "name": "Canal Lifetime (Panregional)",
+      "url": "https://www.gatotv.com/canal/lifetime_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/lifetime_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/lifetime_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.m.acci.n",
+      "name": "Canal M+ Acción",
+      "url": "https://www.gatotv.com/canal/m_accion",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/accion_por_movistar_plus.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/accion_por_movistar_plus.png"
+      }
+    },
+    {
+      "id": "canal.mar.a.visi.n",
+      "name": "Canal María Visión",
+      "url": "https://www.gatotv.com/canal/maria_vision",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/maria_vision.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/maria_vision.png"
+      }
+    },
+    {
+      "id": "canal.max.anime.latinoam.rica",
+      "name": "Canal Max Anime (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/max_anime_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/max_anime.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/max_anime.png"
+      }
+    },
+    {
+      "id": "canal.mc",
+      "name": "Canal MC",
+      "url": "https://www.gatotv.com/canal/mc",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/mc.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/mc.png"
+      }
+    },
+    {
+      "id": "canal.mega.chile",
+      "name": "Canal Mega (Chile)",
+      "url": "https://www.gatotv.com/canal/mega_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/mega_chile.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/mega_chile.png"
+      }
+    },
+    {
+      "id": "canal.mega.espa.a",
+      "name": "Canal Mega (España)",
+      "url": "https://www.gatotv.com/canal/mega_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/mega_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/mega_espana.png"
+      }
+    },
+    {
+      "id": "canal.meganoticias.mx",
+      "name": "Canal Meganoticias MX",
+      "url": "https://www.gatotv.com/canal/meganoticias_mx",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/meganoticias_mx.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/meganoticias_mx.png"
+      }
+    },
+    {
+      "id": "canal.mexiquense.tv",
+      "name": "Canal Mexiquense TV",
+      "url": "https://www.gatotv.com/canal/mexiquense_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/mexiquense_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/mexiquense_tv.png"
+      }
+    },
+    {
+      "id": "canal.milenio.tv",
+      "name": "Canal Milenio TV",
+      "url": "https://www.gatotv.com/canal/milenio_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/milenio_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/milenio_tv.png"
+      }
+    },
+    {
+      "id": "canal.movistar.comedia",
+      "name": "Canal Movistar Comedia",
+      "url": "https://www.gatotv.com/canal/movistar_comedia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/m_comedia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/m_comedia.png"
+      }
+    },
+    {
+      "id": "canal.movistar.laliga",
+      "name": "Canal Movistar LaLiga",
+      "url": "https://www.gatotv.com/canal/movistar_laliga",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/m_laliga.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/m_laliga.png"
+      }
+    },
+    {
+      "id": "canal.mtv.centro",
+      "name": "Canal MTV (Centro)",
+      "url": "https://www.gatotv.com/canal/mtv_centro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/mtv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/mtv.png"
+      }
+    },
+    {
+      "id": "canal.mtv.espa.a",
+      "name": "Canal MTV (España)",
+      "url": "https://www.gatotv.com/canal/mtv_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/mtv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/mtv.png"
+      }
+    },
+    {
+      "id": "canal.mtv.m.xico",
+      "name": "Canal MTV (México)",
+      "url": "https://www.gatotv.com/canal/mtv_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/mtv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/mtv.png"
+      }
+    },
+    {
+      "id": "canal.mtv.sur",
+      "name": "Canal MTV (Sur)",
+      "url": "https://www.gatotv.com/canal/mtv_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/mtv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/mtv.png"
+      }
+    },
+    {
+      "id": "canal.multimedios.costa.rica",
+      "name": "Canal Multimedios (Costa Rica)",
+      "url": "https://www.gatotv.com/canal/multimedios_costa_rica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/multimedios_costa_rica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/multimedios_costa_rica.png"
+      }
+    },
+    {
+      "id": "canal.multimedios.plus",
+      "name": "Canal Multimedios Plus",
+      "url": "https://www.gatotv.com/canal/multimedios_plus",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/multimedios_plus.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/multimedios_plus.png"
+      }
+    },
+    {
+      "id": "canal.national.geographic.centro",
+      "name": "Canal National Geographic (Centro)",
+      "url": "https://www.gatotv.com/canal/national_geographic_centro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/national_geographic_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/national_geographic_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.national.geographic.espa.a",
+      "name": "Canal National Geographic (España)",
+      "url": "https://www.gatotv.com/canal/national_geographic_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/national_geographic_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/national_geographic_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.national.geographic.m.xico",
+      "name": "Canal National Geographic (México)",
+      "url": "https://www.gatotv.com/canal/national_geographic_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/national_geographic_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/national_geographic_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.neox",
+      "name": "Canal Neox",
+      "url": "https://www.gatotv.com/canal/neox",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/neox.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/neox.png"
+      }
+    },
+    {
+      "id": "canal.nfl.network",
+      "name": "Canal NFL Network",
+      "url": "https://www.gatotv.com/canal/nfl_network",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nfl_network.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nfl_network.png"
+      }
+    },
+    {
+      "id": "canal.nhk.world",
+      "name": "Canal NHK World",
+      "url": "https://www.gatotv.com/canal/nhk_world",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nhk_world.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nhk_world.png"
+      }
+    },
+    {
+      "id": "canal.nick.jr.espa.a",
+      "name": "Canal Nick Jr. (España)",
+      "url": "https://www.gatotv.com/canal/nick_junior_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nick_jr.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nick_jr.png"
+      }
+    },
+    {
+      "id": "canal.nick.jr.latinoam.rica",
+      "name": "Canal Nick Jr. (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/nick_junior_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nick_jr.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nick_jr.png"
+      }
+    },
+    {
+      "id": "canal.nickelodeon.centro",
+      "name": "Canal Nickelodeon (Centro)",
+      "url": "https://www.gatotv.com/canal/nickelodeon_centro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon.png"
+      }
+    },
+    {
+      "id": "canal.nickelodeon.espa.a",
+      "name": "Canal Nickelodeon (España)",
+      "url": "https://www.gatotv.com/canal/nickelodeon_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon.png"
+      }
+    },
+    {
+      "id": "canal.nickelodeon.m.xico",
+      "name": "Canal Nickelodeon (México)",
+      "url": "https://www.gatotv.com/canal/nickelodeon_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon.png"
+      }
+    },
+    {
+      "id": "canal.nickmusic",
+      "name": "Canal NickMusic",
+      "url": "https://www.gatotv.com/canal/nickmusic",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nick_music.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nick_music.png"
+      }
+    },
+    {
+      "id": "canal.noticias.py.paraguay",
+      "name": "Canal Noticias PY (Paraguay)",
+      "url": "https://www.gatotv.com/canal/noticias_py",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/noticias_py.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/noticias_py.png"
+      }
+    },
+    {
+      "id": "canal.nova",
+      "name": "Canal Nova",
+      "url": "https://www.gatotv.com/canal/nova",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nova.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nova.png"
+      }
+    },
+    {
+      "id": "canal.ntn24.nuestra.tele.noticias.24.horas",
+      "name": "Canal NTN24 (Nuestra Tele Noticias 24 Horas)",
+      "url": "https://www.gatotv.com/canal/ntn24_nuestra_tele_noticias",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ntn24.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ntn24.png"
+      }
+    },
+    {
+      "id": "canal.odisea",
+      "name": "Canal Odisea",
+      "url": "https://www.gatotv.com/canal/odisea",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/odisea.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/odisea.png"
+      }
+    },
+    {
+      "id": "canal.pakapaka",
+      "name": "Canal Pakapaka",
+      "url": "https://www.gatotv.com/canal/pakapaka",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/paka_paka.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/paka_paka.png"
+      }
+    },
+    {
+      "id": "canal.panamericana.televisi.n",
+      "name": "Canal Panamericana Televisión",
+      "url": "https://www.gatotv.com/canal/panamericana_television",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/panamerikan_television.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/panamerikan_television.png"
+      }
+    },
+    {
+      "id": "canal.p.nico",
+      "name": "Canal Pánico",
+      "url": "https://www.gatotv.com/canal/panico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/panico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/panico.png"
+      }
+    },
+    {
+      "id": "canal.paraguay.tv",
+      "name": "Canal Paraguay TV",
+      "url": "https://www.gatotv.com/canal/paraguay_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/paraguay_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/paraguay_tv.png"
+      }
+    },
+    {
+      "id": "canal.paravisi.n",
+      "name": "Canal Paravisión",
+      "url": "https://www.gatotv.com/canal/paravision",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/paravision.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/paravision.png"
+      }
+    },
+    {
+      "id": "canal.pasiones.estados.unidos",
+      "name": "Canal Pasiones (Estados Unidos)",
+      "url": "https://www.gatotv.com/canal/pasiones_estados_unidos",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/pasiones.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/pasiones.png"
+      }
+    },
+    {
+      "id": "canal.pasiones.latinoam.rica",
+      "name": "Canal Pasiones (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/pasiones_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/pasiones.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/pasiones.png"
+      }
+    },
+    {
+      "id": "canal.per.m.gico",
+      "name": "Canal Perú Mágico",
+      "url": "https://www.gatotv.com/canal/peru_magico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/peru_magico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/peru_magico.png"
+      }
+    },
+    {
+      "id": "canal.plural.tv.m.xico",
+      "name": "Canal Plural TV (México)",
+      "url": "https://www.gatotv.com/canal/plural_tv_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/plural_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/plural_tv.png"
+      }
+    },
+    {
+      "id": "canal.punto.2.puerto.rico",
+      "name": "Canal Punto 2 Puerto Rico",
+      "url": "https://www.gatotv.com/canal/punto_2_puerto_rico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/punto_2_puerto_rico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/punto_2_puerto_rico.png"
+      }
+    },
+    {
+      "id": "canal.px.sports",
+      "name": "Canal PX Sports",
+      "url": "https://www.gatotv.com/canal/px_sports",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/px_sports.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/px_sports.png"
+      }
+    },
+    {
+      "id": "canal.rai.international",
+      "name": "Canal RAI International",
+      "url": "https://www.gatotv.com/canal/rai_international",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/rai_italia_international.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/rai_italia_international.png"
+      }
+    },
+    {
+      "id": "canal.rcn.colombia",
+      "name": "Canal RCN (Colombia)",
+      "url": "https://www.gatotv.com/canal/rcn_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/rcn_nuestra_tele.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/rcn_nuestra_tele.png"
+      }
+    },
+    {
+      "id": "canal.rcn.novelas",
+      "name": "Canal RCN Novelas",
+      "url": "https://www.gatotv.com/canal/rcn_novelas",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/rcn_novelas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/rcn_novelas.png"
+      }
+    },
+    {
+      "id": "canal.rcn.nuestra.tele.internacional",
+      "name": "Canal RCN Nuestra Tele (Internacional)",
+      "url": "https://www.gatotv.com/canal/rcn_nuestra_tele_internacional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/rcn_nuestra_tele.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/rcn_nuestra_tele.png"
+      }
+    },
+    {
+      "id": "canal.real.madrid.tv",
+      "name": "Canal Real Madrid TV",
+      "url": "https://www.gatotv.com/canal/real_madrid_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/real_madrid_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/real_madrid_tv.png"
+      }
+    },
+    {
+      "id": "canal.regi.n",
+      "name": "Canal Región+",
+      "url": "https://www.gatotv.com/canal/region_mas",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/region_mas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/region_mas.png"
+      }
+    },
+    {
+      "id": "canal.semillitas",
+      "name": "Canal Semillitas",
+      "url": "https://www.gatotv.com/canal/semillitas",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/semillitas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/semillitas.png"
+      }
+    },
+    {
+      "id": "canal.se.al.colombia",
+      "name": "Canal Señal Colombia",
+      "url": "https://www.gatotv.com/canal/senal_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/senal_colombia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/senal_colombia.png"
+      }
+    },
+    {
+      "id": "canal.sky.one.m.xico",
+      "name": "Canal Sky One (México)",
+      "url": "https://www.gatotv.com/canal/sky_one_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sky_one_mexico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sky_one_mexico.png"
+      }
+    },
+    {
+      "id": "canal.sky.sports.1.m.xico",
+      "name": "Canal Sky Sports 1 (México)",
+      "url": "https://www.gatotv.com/canal/sky_sports_1_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sky_sports_1_mexico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sky_sports_1_mexico.png"
+      }
+    },
+    {
+      "id": "canal.sky.sports.16",
+      "name": "Canal Sky Sports 16",
+      "url": "https://www.gatotv.com/canal/sky_sports_16",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sky_sports_16.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sky_sports_16.png"
+      }
+    },
+    {
+      "id": "canal.sky.sports.24",
+      "name": "Canal Sky Sports 24",
+      "url": "https://www.gatotv.com/canal/sky_sports_24",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sky_sports_24.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sky_sports_24.png"
+      }
+    },
+    {
+      "id": "canal.snt.paraguay",
+      "name": "Canal SNT (Paraguay)",
+      "url": "https://www.gatotv.com/canal/snt",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/snt_paraguay.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/snt_paraguay.png"
+      }
+    },
+    {
+      "id": "canal.sony.chile",
+      "name": "Canal Sony (Chile)",
+      "url": "https://www.gatotv.com/canal/sony_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sony_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sony_channel.png"
+      }
+    },
+    {
+      "id": "canal.sony.m.xico",
+      "name": "Canal Sony (México)",
+      "url": "https://www.gatotv.com/canal/sony_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sony_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sony_channel.png"
+      }
+    },
+    {
+      "id": "canal.sony.centro",
+      "name": "Canal Sony Centro",
+      "url": "https://www.gatotv.com/canal/sony_centro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sony_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sony_channel.png"
+      }
+    },
+    {
+      "id": "canal.sony.movies.latinoam.rica",
+      "name": "Canal Sony Movies Latinoamérica",
+      "url": "https://www.gatotv.com/canal/sony_movies_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sony_movies.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sony_movies.png"
+      }
+    },
+    {
+      "id": "canal.sorpresa",
+      "name": "Canal Sorpresa",
+      "url": "https://www.gatotv.com/canal/sorpresa",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sorpresa.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sorpresa.png"
+      }
+    },
+    {
+      "id": "canal.space.chile",
+      "name": "Canal Space (Chile)",
+      "url": "https://www.gatotv.com/canal/space_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/space.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/space.png"
+      }
+    },
+    {
+      "id": "canal.space.m.xico",
+      "name": "Canal Space (México)",
+      "url": "https://www.gatotv.com/canal/space_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/space.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/space.png"
+      }
+    },
+    {
+      "id": "canal.space.panregional",
+      "name": "Canal Space (Panregional)",
+      "url": "https://www.gatotv.com/canal/space_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/space.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/space.png"
+      }
+    },
+    {
+      "id": "canal.space.sur",
+      "name": "Canal Space (Sur)",
+      "url": "https://www.gatotv.com/canal/space_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/space.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/space.png"
+      }
+    },
+    {
+      "id": "canal.star.channel.argentina",
+      "name": "Canal Star Channel (Argentina)",
+      "url": "https://www.gatotv.com/canal/star_channel_argentina",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/star_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/star_channel.png"
+      }
+    },
+    {
+      "id": "canal.star.channel.centro",
+      "name": "Canal Star Channel (Centro)",
+      "url": "https://www.gatotv.com/canal/star_channel_centro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/star_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/star_channel.png"
+      }
+    },
+    {
+      "id": "canal.star.channel.m.xico",
+      "name": "Canal Star Channel (México)",
+      "url": "https://www.gatotv.com/canal/star_channel_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/star_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/star_channel.png"
+      }
+    },
+    {
+      "id": "canal.star.tve",
+      "name": "Canal Star TVE",
+      "url": "https://www.gatotv.com/canal/star_tve",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/star_tve_hd.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/star_tve_hd.png"
+      }
+    },
+    {
+      "id": "canal.starz.encore.espa.ol",
+      "name": "Canal Starz Encore Español",
+      "url": "https://www.gatotv.com/canal/starz_encore_espanol",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/starz_encore_espanol.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/starz_encore_espanol.png"
+      }
+    },
+    {
+      "id": "canal.studio.universal.m.xico",
+      "name": "Canal Studio Universal (México)",
+      "url": "https://www.gatotv.com/canal/studio_universal_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/studio_universal.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/studio_universal.png"
+      }
+    },
+    {
+      "id": "canal.studio.universal.panregional",
+      "name": "Canal Studio Universal (Panregional)",
+      "url": "https://www.gatotv.com/canal/studio_universal_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/studio_universal.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/studio_universal.png"
+      }
+    },
+    {
+      "id": "canal.sun.channel",
+      "name": "Canal Sun Channel",
+      "url": "https://www.gatotv.com/canal/sun_channel",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sun_channel.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sun_channel.png"
+      }
+    },
+    {
+      "id": "canal.sundance.tv.espa.a",
+      "name": "Canal Sundance TV (España)",
+      "url": "https://www.gatotv.com/canal/sundance_tv_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sundance_tv_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sundance_tv_espana.png"
+      }
+    },
+    {
+      "id": "canal.sur",
+      "name": "Canal Sur",
+      "url": "https://www.gatotv.com/canal/sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sur.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sur.png"
+      }
+    },
+    {
+      "id": "canal.sur.andaluc.a",
+      "name": "Canal Sur Andalucía",
+      "url": "https://www.gatotv.com/canal/sur_andalucia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sur_andalucia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sur_andalucia.png"
+      }
+    },
+    {
+      "id": "canal.sur.tv.itap.a.paraguay",
+      "name": "Canal Sur TV Itapúa (Paraguay)",
+      "url": "https://www.gatotv.com/canal/sur_tv_itapua_paraguay",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/sur_tv_itapua_paraguay.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/sur_tv_itapua_paraguay.png"
+      }
+    },
+    {
+      "id": "canal.syfy.espa.a",
+      "name": "Canal Syfy (España)",
+      "url": "https://www.gatotv.com/canal/syfy_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/syfy.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/syfy.png"
+      }
+    },
+    {
+      "id": "canal.tcm.espa.a",
+      "name": "Canal TCM (España)",
+      "url": "https://www.gatotv.com/canal/tcm_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tcm_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tcm_espana.png"
+      }
+    },
+    {
+      "id": "canal.tcm.panregional",
+      "name": "Canal TCM (Panregional)",
+      "url": "https://www.gatotv.com/canal/tcm_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tcm.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tcm.png"
+      }
+    },
+    {
+      "id": "canal.teleamazonas",
+      "name": "Canal Teleamazonas",
+      "url": "https://www.gatotv.com/canal/teleamazonas",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/teleamazonas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/teleamazonas.png"
+      }
+    },
+    {
+      "id": "canal.teleantioquia",
+      "name": "Canal Teleantioquia",
+      "url": "https://www.gatotv.com/canal/teleantioquia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/teleantioquia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/teleantioquia.png"
+      }
+    },
+    {
+      "id": "canal.telecaf",
+      "name": "Canal Telecafé",
+      "url": "https://www.gatotv.com/canal/telecafe",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telecafe.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telecafe.png"
+      }
+    },
+    {
+      "id": "canal.telecaribe",
+      "name": "Canal Telecaribe",
+      "url": "https://www.gatotv.com/canal/telecaribe",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telecaribe.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telecaribe.png"
+      }
+    },
+    {
+      "id": "canal.telecentro.tv",
+      "name": "Canal Telecentro TV",
+      "url": "https://www.gatotv.com/canal/telecentro_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telecentro_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telecentro_tv.png"
+      }
+    },
+    {
+      "id": "canal.teledeporte",
+      "name": "Canal Teledeporte",
+      "url": "https://www.gatotv.com/canal/teledeporte",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/teledeporte.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/teledeporte.png"
+      }
+    },
+    {
+      "id": "canal.telef.argentina",
+      "name": "Canal Telefé (Argentina)",
+      "url": "https://www.gatotv.com/canal/telefe_argentina",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telefe_argentina.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telefe_argentina.png"
+      }
+    },
+    {
+      "id": "canal.telefe.internacional",
+      "name": "Canal Telefe Internacional",
+      "url": "https://www.gatotv.com/canal/telefe_internacional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telefe_internacional.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telefe_internacional.png"
+      }
+    },
+    {
+      "id": "canal.telef.rmula",
+      "name": "Canal Telefórmula",
+      "url": "https://www.gatotv.com/canal/teleformula",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/teleformula.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/teleformula.png"
+      }
+    },
+    {
+      "id": "canal.telefuturo",
+      "name": "Canal Telefuturo",
+      "url": "https://www.gatotv.com/canal/telefuturo",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telefuturo.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telefuturo.png"
+      }
+    },
+    {
+      "id": "canal.telehit",
+      "name": "Canal Telehit",
+      "url": "https://www.gatotv.com/canal/telehit",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telehit.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telehit.png"
+      }
+    },
+    {
+      "id": "canal.telehit.m.sica",
+      "name": "Canal Telehit Música",
+      "url": "https://www.gatotv.com/canal/telehit_musica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telehit_musica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telehit_musica.png"
+      }
+    },
+    {
+      "id": "canal.telehit.m.sica.plus",
+      "name": "Canal Telehit Música Plus",
+      "url": "https://www.gatotv.com/canal/telehit_musica_plus",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telehit_musica_plus.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telehit_musica_plus.png"
+      }
+    },
+    {
+      "id": "canal.telemadrid",
+      "name": "Canal TeleMadrid",
+      "url": "https://www.gatotv.com/canal/telemadrid",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telemadrid.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telemadrid.png"
+      }
+    },
+    {
+      "id": "canal.telemundo.m.xico",
+      "name": "Canal Telemundo (México)",
+      "url": "https://www.gatotv.com/canal/telemundo_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telemundo.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telemundo.png"
+      }
+    },
+    {
+      "id": "canal.telemundo.panregional",
+      "name": "Canal Telemundo (Panregional)",
+      "url": "https://www.gatotv.com/canal/telemundo_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telemundo.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telemundo.png"
+      }
+    },
+    {
+      "id": "canal.telemundo.puerto.rico",
+      "name": "Canal Telemundo Puerto Rico",
+      "url": "https://www.gatotv.com/canal/telemundo_puerto_rico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telemundo.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telemundo.png"
+      }
+    },
+    {
+      "id": "canal.telenostalgia",
+      "name": "Canal Telenostalgia",
+      "url": "https://www.gatotv.com/canal/telenostalgia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telenostalgia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telenostalgia.png"
+      }
+    },
+    {
+      "id": "canal.telepac.fico",
+      "name": "Canal Telepacífico",
+      "url": "https://www.gatotv.com/canal/telepacifico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telepacifico.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telepacifico.png"
+      }
+    },
+    {
+      "id": "canal.telesistema.informativo.tsi.honduras",
+      "name": "Canal Telesistema Informativo (TSI) (Honduras)",
+      "url": "https://www.gatotv.com/canal/tsi_honduras",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/telesistema_hondureno.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/telesistema_hondureno.png"
+      }
+    },
+    {
+      "id": "canal.teleunion.rep.blica.dominicana",
+      "name": "Canal Teleunion (República Dominicana)",
+      "url": "https://www.gatotv.com/canal/teleunion_republica_dominicana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/teleunion.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/teleunion.png"
+      }
+    },
+    {
+      "id": "canal.televisi.n.canaria",
+      "name": "Canal Televisión Canaria",
+      "url": "https://www.gatotv.com/canal/television_canaria",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/television_canaria.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/television_canaria.png"
+      }
+    },
+    {
+      "id": "canal.televisi.n.dominicana",
+      "name": "Canal Televisión Dominicana",
+      "url": "https://www.gatotv.com/canal/tv_dominicana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_dominicana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_dominicana.png"
+      }
+    },
+    {
+      "id": "canal.televisi.n.p.blica.argentina",
+      "name": "Canal Televisión Pública (Argentina)",
+      "url": "https://www.gatotv.com/canal/television_publica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/television_publica_argentina.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/television_publica_argentina.png"
+      }
+    },
+    {
+      "id": "canal.tlc.m.xico",
+      "name": "Canal TLC (México)",
+      "url": "https://www.gatotv.com/canal/tlc_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tlc.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tlc.png"
+      }
+    },
+    {
+      "id": "canal.tlc.panregional",
+      "name": "Canal TLC (Panregional)",
+      "url": "https://www.gatotv.com/canal/tlc_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tlc.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tlc.png"
+      }
+    },
+    {
+      "id": "canal.tlnovelas.latinoam.rica",
+      "name": "Canal TLNovelas (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/tlnovelas_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas.png"
+      }
+    },
+    {
+      "id": "canal.tlnovelas.m.xico",
+      "name": "Canal TLNovelas (México)",
+      "url": "https://www.gatotv.com/canal/tlnovelas_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tlnovelas.png"
+      }
+    },
+    {
+      "id": "canal.tnt.centroam.rica.y.caribe",
+      "name": "Canal TNT (Centroamérica y Caribe)",
+      "url": "https://www.gatotv.com/canal/tnt_centroamerica_y_caribe",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.tnt.m.xico",
+      "name": "Canal TNT (México)",
+      "url": "https://www.gatotv.com/canal/tnt_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.tnt.pac.fico",
+      "name": "Canal TNT (Pacífico)",
+      "url": "https://www.gatotv.com/canal/tnt_pacifico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.tnt.sur",
+      "name": "Canal TNT (Sur)",
+      "url": "https://www.gatotv.com/canal/tnt_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.tnt.novelas.guatemala",
+      "name": "Canal TNT Novelas (Guatemala)",
+      "url": "https://www.gatotv.com/canal/tnt_novelas_guatemala",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.tnt.novelas.latinoam.rica",
+      "name": "Canal TNT Novelas (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/tnt_novelas_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_novelas_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.tnt.series",
+      "name": "Canal TNT Series",
+      "url": "https://www.gatotv.com/canal/tnt_series",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_series.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tnt_series.png"
+      }
+    },
+    {
+      "id": "canal.tooncast",
+      "name": "Canal Tooncast",
+      "url": "https://www.gatotv.com/canal/tooncast",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tooncast.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tooncast.png"
+      }
+    },
+    {
+      "id": "canal.tr3s",
+      "name": "Canal Tr3s",
+      "url": "https://www.gatotv.com/canal/tr3s",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tres.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tres.png"
+      }
+    },
+    {
+      "id": "canal.tro",
+      "name": "Canal Tro",
+      "url": "https://www.gatotv.com/canal/tro",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tro.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tro.png"
+      }
+    },
+    {
+      "id": "canal.tudn.centroam.rica",
+      "name": "Canal TUDN (Centroamérica)",
+      "url": "https://www.gatotv.com/canal/tudn_centroamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tudn.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tudn.png"
+      }
+    },
+    {
+      "id": "canal.tudn.estados.unidos",
+      "name": "Canal TUDN (Estados Unidos)",
+      "url": "https://www.gatotv.com/canal/tudn_estados_unidos",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tudn.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tudn.png"
+      }
+    },
+    {
+      "id": "canal.tudn.m.xico",
+      "name": "Canal TUDN (México)",
+      "url": "https://www.gatotv.com/canal/tudn_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tudn.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tudn.png"
+      }
+    },
+    {
+      "id": "canal.tv.agro.centroam.rica",
+      "name": "Canal TV Agro Centroamérica",
+      "url": "https://www.gatotv.com/canal/tv_agro_centroamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_agro_centroamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_agro_centroamerica.png"
+      }
+    },
+    {
+      "id": "canal.tv.azteca.coraz.n",
+      "name": "Canal TV Azteca Corazón",
+      "url": "https://www.gatotv.com/canal/tv_azteca_corazon",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_azteca_corazon.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_azteca_corazon.png"
+      }
+    },
+    {
+      "id": "canal.tv.azteca.deportes",
+      "name": "Canal TV Azteca Deportes",
+      "url": "https://www.gatotv.com/canal/tv_azteca_deportes",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_azteca_deportes.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_azteca_deportes.png"
+      }
+    },
+    {
+      "id": "canal.tv.azteca.mundo",
+      "name": "Canal TV Azteca Mundo",
+      "url": "https://www.gatotv.com/canal/tv_azteca_mundo",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_azteca_mundo.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_azteca_mundo.png"
+      }
+    },
+    {
+      "id": "canal.tv.chile",
+      "name": "Canal TV Chile",
+      "url": "https://www.gatotv.com/canal/tv_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_chile.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_chile.png"
+      }
+    },
+    {
+      "id": "canal.tv.globo.internacional",
+      "name": "Canal TV Globo Internacional",
+      "url": "https://www.gatotv.com/canal/tv_globo_internacional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_globo_internacional.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tv_globo_internacional.png"
+      }
+    },
+    {
+      "id": "canal.tv5monde",
+      "name": "Canal TV5MONDE",
+      "url": "https://www.gatotv.com/canal/tv5monde",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tv5monde.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tv5monde.png"
+      }
+    },
+    {
+      "id": "canal.tvc.deportes",
+      "name": "Canal TVC Deportes",
+      "url": "https://www.gatotv.com/canal/tvc_deportes",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tvc_deportes.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tvc_deportes.png"
+      }
+    },
+    {
+      "id": "canal.tve.internacional.televisi.n.espa.ola",
+      "name": "Canal TVE Internacional (Televisión Española)",
+      "url": "https://www.gatotv.com/canal/tve",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tve_internacional.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tve_internacional.png"
+      }
+    },
+    {
+      "id": "canal.tvn.chile",
+      "name": "Canal TVN (Chile)",
+      "url": "https://www.gatotv.com/canal/tvn_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tvn_chile.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tvn_chile.png"
+      }
+    },
+    {
+      "id": "canal.tvunam",
+      "name": "Canal TVUNAM",
+      "url": "https://www.gatotv.com/canal/tvunam",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tvunam.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tvunam.png"
+      }
+    },
+    {
+      "id": "canal.tyc.sports",
+      "name": "Canal TyC Sports",
+      "url": "https://www.gatotv.com/canal/tyc_sports",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/tyc_sports.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/tyc_sports.png"
+      }
+    },
+    {
+      "id": "canal.ultra.cine",
+      "name": "Canal Ultra Cine",
+      "url": "https://www.gatotv.com/canal/ultra_cine",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png"
+      }
+    },
+    {
+      "id": "canal.ultra.docu",
+      "name": "Canal Ultra Docu",
+      "url": "https://www.gatotv.com/canal/ultra_docu",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png"
+      }
+    },
+    {
+      "id": "canal.ultra.fiesta",
+      "name": "Canal Ultra Fiesta",
+      "url": "https://www.gatotv.com/canal/ultra_fiesta",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png"
+      }
+    },
+    {
+      "id": "canal.ultra.film",
+      "name": "Canal Ultra Film",
+      "url": "https://www.gatotv.com/canal/ultra_film",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png"
+      }
+    },
+    {
+      "id": "canal.ultra.kidz",
+      "name": "Canal Ultra Kidz",
+      "url": "https://www.gatotv.com/canal/ultra_kidz",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png"
+      }
+    },
+    {
+      "id": "canal.ultra.tainment",
+      "name": "Canal Ultra Tainment",
+      "url": "https://www.gatotv.com/canal/ultra_tainment",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ultra.png"
+      }
+    },
+    {
+      "id": "canal.unicable.m.xico",
+      "name": "Canal Unicable (México)",
+      "url": "https://www.gatotv.com/canal/unicable",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/unicable.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/unicable.png"
+      }
+    },
+    {
+      "id": "canal.unicanal",
+      "name": "Canal Unicanal",
+      "url": "https://www.gatotv.com/canal/unicanal",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/unicanal.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/unicanal.png"
+      }
+    },
+    {
+      "id": "canal.universal.cinema",
+      "name": "Canal Universal Cinema",
+      "url": "https://www.gatotv.com/canal/universal_cinema",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_cinema.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_cinema.png"
+      }
+    },
+    {
+      "id": "canal.universal.comedy",
+      "name": "Canal Universal Comedy",
+      "url": "https://www.gatotv.com/canal/universal_comedy",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_comedy.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_comedy.png"
+      }
+    },
+    {
+      "id": "canal.universal.crime",
+      "name": "Canal Universal Crime",
+      "url": "https://www.gatotv.com/canal/universal_crime",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_crime.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_crime.png"
+      }
+    },
+    {
+      "id": "canal.universal.premiere",
+      "name": "Canal Universal Premiere",
+      "url": "https://www.gatotv.com/canal/universal_premiere",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_premiere.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_premiere.png"
+      }
+    },
+    {
+      "id": "canal.universal.reality",
+      "name": "Canal Universal Reality",
+      "url": "https://www.gatotv.com/canal/universal_reality",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_reality.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_reality.png"
+      }
+    },
+    {
+      "id": "canal.universal.tv.m.xico",
+      "name": "Canal Universal TV (México)",
+      "url": "https://www.gatotv.com/canal/universal_tv_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv.png"
+      }
+    },
+    {
+      "id": "canal.universal.tv.panregional",
+      "name": "Canal Universal TV (Panregional)",
+      "url": "https://www.gatotv.com/canal/universal_tv_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/universal_tv.png"
+      }
+    },
+    {
+      "id": "canal.universo",
+      "name": "Canal Universo",
+      "url": "https://www.gatotv.com/canal/universo",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/universo.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/universo.png"
+      }
+    },
+    {
+      "id": "canal.univisi.n.latinoam.rica",
+      "name": "Canal Univisión (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/univision_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/univision.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/univision.png"
+      }
+    },
+    {
+      "id": "canal.univision.tlnovelas",
+      "name": "Canal Univision TLNovelas",
+      "url": "https://www.gatotv.com/canal/univision_tlnovelas",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/univision_tlnovelas.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/univision_tlnovelas.png"
+      }
+    },
+    {
+      "id": "canal.usa.network.latinoam.rica",
+      "name": "Canal USA Network (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/usa_network_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/usa_network_latinoamerica.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/usa_network_latinoamerica.png"
+      }
+    },
+    {
+      "id": "canal.ve.plus.estados.unidos",
+      "name": "Canal Ve Plus (Estados Unidos)",
+      "url": "https://www.gatotv.com/canal/ve_plus_estados_unidos",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ve_plus.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ve_plus.png"
+      }
+    },
+    {
+      "id": "canal.ve.plus.latinoam.rica",
+      "name": "Canal Ve Plus (Latinoamérica)",
+      "url": "https://www.gatotv.com/canal/ve_plus_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/ve_plus.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/ve_plus.png"
+      }
+    },
+    {
+      "id": "canal.v.a.x",
+      "name": "Canal Vía X",
+      "url": "https://www.gatotv.com/canal/via_x",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/via_x.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/via_x.png"
+      }
+    },
+    {
+      "id": "canal.vibra.tv",
+      "name": "Canal Vibra TV",
+      "url": "https://www.gatotv.com/canal/vibra_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/vibra_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/vibra_tv.png"
+      }
+    },
+    {
+      "id": "canal.video.rola",
+      "name": "Canal Video Rola",
+      "url": "https://www.gatotv.com/canal/video_rola",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/video_rola.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/video_rola.png"
+      }
+    },
+    {
+      "id": "canal.viendomovies",
+      "name": "Canal ViendoMovies",
+      "url": "https://www.gatotv.com/canal/viendomovies",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/viendomovies.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/viendomovies.png"
+      }
+    },
+    {
+      "id": "canal.vtv.honduras.vica.tv",
+      "name": "Canal VTV Honduras (Vica TV)",
+      "url": "https://www.gatotv.com/canal/vtv_honduras_vica_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/9_de_honduras.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/9_de_honduras.png"
+      }
+    },
+    {
+      "id": "canal.wapa.2.deportes",
+      "name": "Canal WAPA 2 Deportes",
+      "url": "https://www.gatotv.com/canal/wapa_2_deportes",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/wapa_2_deportes.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/wapa_2_deportes.png"
+      }
+    },
+    {
+      "id": "canal.wapa.tv",
+      "name": "Canal WAPA-TV",
+      "url": "https://www.gatotv.com/canal/wapa_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/wapa_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/wapa_tv.png"
+      }
+    },
+    {
+      "id": "canal.warner.tv.espa.a",
+      "name": "Canal Warner TV (España)",
+      "url": "https://www.gatotv.com/canal/warner_tv_espana",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv_espana.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv_espana.png"
+      }
+    },
+    {
+      "id": "canal.warner.tv.chile",
+      "name": "Canal Warner TV (Chile)",
+      "url": "https://www.gatotv.com/canal/warner_tv_chile",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv.png"
+      }
+    },
+    {
+      "id": "canal.warner.tv.m.xico",
+      "name": "Canal Warner TV (México)",
+      "url": "https://www.gatotv.com/canal/warner_tv_mexico",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv.png"
+      }
+    },
+    {
+      "id": "canal.warner.tv.panregional",
+      "name": "Canal Warner TV (Panregional)",
+      "url": "https://www.gatotv.com/canal/warner_tv_panregional",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv.png"
+      }
+    },
+    {
+      "id": "canal.warner.tv.sur",
+      "name": "Canal Warner TV (Sur)",
+      "url": "https://www.gatotv.com/canal/warner_tv_sur",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/warner_tv.png"
+      }
+    },
+    {
+      "id": "canal.willax.tv",
+      "name": "Canal Willax TV",
+      "url": "https://www.gatotv.com/canal/willax_tv",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/willax_tv.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/willax_tv.png"
+      }
+    },
+    {
+      "id": "canal.wobi",
+      "name": "Canal WOBI",
+      "url": "https://www.gatotv.com/canal/wobi",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/wobi.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/wobi.png"
+      }
+    },
+    {
+      "id": "canal.zona.latina",
+      "name": "Canal Zona Latina",
+      "url": "https://www.gatotv.com/canal/zona_latina",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/zona_latina.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/zona_latina.png"
+      }
+    },
+    {
+      "id": "canal.zoom.colombia",
+      "name": "Canal ZOOM (Colombia)",
+      "url": "https://www.gatotv.com/canal/zoom_colombia",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/zoom_colombia.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/zoom_colombia.png"
+      }
+    },
+    {
+      "id": "canal.zoomoo.latinoam.rica",
+      "name": "Canal ZooMoo Latinoamérica",
+      "url": "https://www.gatotv.com/canal/zoomoo_latinoamerica",
+      "images": {
+        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/zoomoo.png",
+        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/zoomoo.png"
+      }
+    }
+  ]
+}
