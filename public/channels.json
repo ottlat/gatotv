@@ -1,6 +1,6 @@
 {
   "source": "GatoTV",
-  "generated_at": "2026-12-31T13:05:37.021942+00:00",
+  "generated_at": "2026-12-31T22:40:52.685583+00:00",
   "timezone": "UTC",
   "channels": [
     {
@@ -1432,15 +1432,6 @@
       "images": {
         "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas.png",
         "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/de_las_estrellas.png"
-      }
-    },
-    {
-      "id": "canal.de.pel.cula",
-      "name": "Canal De Película",
-      "url": "https://www.gatotv.com/canal/de_pelicula",
-      "images": {
-        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/de_pelicula.png",
-        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/de_pelicula.png"
       }
     },
     {
@@ -2914,15 +2905,6 @@
       "id": "canal.nickelodeon.espa.a",
       "name": "Canal Nickelodeon (España)",
       "url": "https://www.gatotv.com/canal/nickelodeon_espana",
-      "images": {
-        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon.png",
-        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon.png"
-      }
-    },
-    {
-      "id": "canal.nickelodeon.m.xico",
-      "name": "Canal Nickelodeon (México)",
-      "url": "https://www.gatotv.com/canal/nickelodeon_mexico",
       "images": {
         "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon.png",
         "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/nickelodeon.png"
