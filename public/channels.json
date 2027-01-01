@@ -1,6 +1,6 @@
 {
   "source": "GatoTV",
-  "generated_at": "2026-12-31T22:40:52.685583+00:00",
+  "generated_at": "2027-01-01T03:48:19.815833+00:00",
   "timezone": "UTC",
   "channels": [
     {
@@ -1741,15 +1741,6 @@
       }
     },
     {
-      "id": "canal.elgourmet",
-      "name": "Canal Elgourmet",
-      "url": "https://www.gatotv.com/canal/elgourmet",
-      "images": {
-        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/elgourmet.png",
-        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/elgourmet.png"
-      }
-    },
-    {
       "id": "canal.energy",
       "name": "Canal Energy",
       "url": "https://www.gatotv.com/canal/energy",
@@ -2341,15 +2332,6 @@
       "images": {
         "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_plus.png",
         "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_plus.png"
-      }
-    },
-    {
-      "id": "canal.golden.premier",
-      "name": "Canal Golden Premier",
-      "url": "https://www.gatotv.com/canal/golden_premier",
-      "images": {
-        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_premier.png",
-        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/golden_premier.png"
       }
     },
     {
