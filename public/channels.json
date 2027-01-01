@@ -1,6 +1,6 @@
 {
   "source": "GatoTV",
-  "generated_at": "2027-01-01T13:39:09.505201+00:00",
+  "generated_at": "2027-01-01T22:45:53.334315+00:00",
   "timezone": "UTC",
   "channels": [
     {
@@ -1924,15 +1924,6 @@
       "id": "canal.espn.6.centroam.rica.y.rep.blica.dominicana",
       "name": "Canal ESPN 6 (Centroamérica y República Dominicana)",
       "url": "https://www.gatotv.com/canal/espn_6_centroamerica_y_republica_dominicana",
-      "images": {
-        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_6.png",
-        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_6.png"
-      }
-    },
-    {
-      "id": "canal.espn.6.m.xico",
-      "name": "Canal ESPN 6 (México)",
-      "url": "https://www.gatotv.com/canal/espn_6_mexico",
       "images": {
         "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_6.png",
         "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/espn_6.png"
