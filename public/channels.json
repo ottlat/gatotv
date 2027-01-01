@@ -1,6 +1,6 @@
 {
   "source": "GatoTV",
-  "generated_at": "2027-01-01T03:48:19.815833+00:00",
+  "generated_at": "2027-01-01T13:39:09.505201+00:00",
   "timezone": "UTC",
   "channels": [
     {
@@ -1156,15 +1156,6 @@
       }
     },
     {
-      "id": "canal.cine.mexicano",
-      "name": "Canal Cine Mexicano",
-      "url": "https://www.gatotv.com/canal/cine_mexicano",
-      "images": {
-        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cine_mexicano.png",
-        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cine_mexicano.png"
-      }
-    },
-    {
       "id": "canal.cine.nostalgia",
       "name": "Canal Cine Nostalgia",
       "url": "https://www.gatotv.com/canal/cine_nostalgia",
@@ -1252,15 +1243,6 @@
       "images": {
         "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinema_mas.png",
         "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinema_mas.png"
-      }
-    },
-    {
-      "id": "canal.cinema.platino",
-      "name": "Canal Cinema Platino",
-      "url": "https://www.gatotv.com/canal/cinema_platino",
-      "images": {
-        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cinema_platino.png",
-        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cinema_platino.png"
       }
     },
     {
@@ -2953,15 +2935,6 @@
       "images": {
         "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/panamerikan_television.png",
         "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/panamerikan_television.png"
-      }
-    },
-    {
-      "id": "canal.p.nico",
-      "name": "Canal Pánico",
-      "url": "https://www.gatotv.com/canal/panico",
-      "images": {
-        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/panico.png",
-        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/panico.png"
       }
     },
     {
