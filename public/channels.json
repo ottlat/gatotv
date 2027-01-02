@@ -1,6 +1,6 @@
 {
   "source": "GatoTV",
-  "generated_at": "2027-01-01T22:45:53.334315+00:00",
+  "generated_at": "2027-01-02T03:28:54.265013+00:00",
   "timezone": "UTC",
   "channels": [
     {
@@ -1075,30 +1075,12 @@
       }
     },
     {
-      "id": "canal.cartoon.network.m.xico",
-      "name": "Canal Cartoon Network (México)",
-      "url": "https://www.gatotv.com/canal/cartoon_network_mexico",
-      "images": {
-        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png",
-        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png"
-      }
-    },
-    {
       "id": "canal.cartoon.network.pac.fico",
       "name": "Canal Cartoon Network (Pacífico)",
       "url": "https://www.gatotv.com/canal/cartoon_network_pacifico",
       "images": {
         "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png",
         "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoon_network_latinoamerica.png"
-      }
-    },
-    {
-      "id": "canal.cartoonito.m.xico",
-      "name": "Canal Cartoonito (México)",
-      "url": "https://www.gatotv.com/canal/cartoonito_mexico",
-      "images": {
-        "logo": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito.png",
-        "icon": "https://imagenes.gatotv.com/logos/canales/oscuros/cartoonito.png"
       }
     },
     {
