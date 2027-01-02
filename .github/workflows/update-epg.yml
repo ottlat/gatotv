@@ -5,8 +5,8 @@ on:
     branches:
       - main
   schedule:
-    # Cada 6 horas: 00:17, 06:17, 12:17 y 18:17, hora de Perú
-    - cron: "17 5,11,17,23 * * *"
+    # Cada 3 horas, sincronizado con los demás repositorios EPG
+    - cron: "17 */3 * * *"
   workflow_dispatch:
 
 permissions:
